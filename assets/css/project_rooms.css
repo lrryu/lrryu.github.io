@@ -266,3 +266,30 @@ html[lang='zh-CN'] .room-wandering-by-tea .room-copy h1,html[lang='zh-CN'] .room
  .theme-treehouse .model-exhibit .exhibit-heading { margin-bottom:16px; }
  .theme-treehouse .model-exhibit .exhibit-heading .kicker { margin-bottom:6px; }
 }
+
+/* The treehouse is a shared undertaking, recorded beside its original poster. */
+.theme-treehouse .volunteer-exhibit { display:grid; grid-template-columns:.9fr 1.1fr; align-items:center; gap:5vw; padding:28px 5vw; background:#e6e8dd; background-image:linear-gradient(#5a705210 1px,transparent 1px),linear-gradient(90deg,#5a705210 1px,transparent 1px); background-size:72px 72px; }
+.volunteer-poster { margin:0; min-width:0; }
+.volunteer-poster > a { display:block; width:fit-content; margin:auto; background:#fff; border:1px solid #9aa68e; padding:8px; box-shadow:10px 10px 0 #697c4d19; }
+.volunteer-poster img { display:block; width:auto; height:auto; max-width:100%; max-height:calc(100dvh - 270px); object-fit:contain; }
+.volunteer-poster figcaption { max-width:46ch; margin:14px auto 0; font-size:14px; line-height:1.6; color:#4c5a46; }
+.volunteer-poster .text-link { padding-block:3px; margin-left:10px; }
+.volunteer-story h2 { font-size:clamp(30px,3.4vw,50px); margin-bottom:20px; }
+.volunteer-story > p { font-size:16px; line-height:1.85; margin-bottom:16px; }
+.volunteer-story .kicker { margin-bottom:12px; font-size:14px; }
+.volunteer-story .volunteer-role { font-size:14px; color:#455e42; border-block:1px solid #a5b19a; padding:10px 0; }
+.volunteer-thanks { border-left:3px solid #607a4e; padding:4px 0 4px 22px; margin:24px 0; }
+.volunteer-thanks h3 { font-size:22px; line-height:1.4; margin-bottom:12px; }
+.volunteer-thanks p { font-size:16px; line-height:1.85; }
+.volunteer-story .volunteer-archive-note { font-size:14px; color:#5c6655; margin-bottom:0; }
+@media(max-width:860px) {
+ .theme-treehouse .volunteer-exhibit { grid-template-columns:1fr; padding:28px 24px; gap:30px; align-content:start; }
+ .volunteer-story { grid-row:1; }
+ .volunteer-poster img { max-height:none; width:100%; }
+ .volunteer-story h2 { font-size:34px; }
+}
+@media print {
+ .theme-treehouse .volunteer-exhibit { display:block!important; }
+ .volunteer-poster img { max-height:70vh; }
+ .volunteer-thanks { break-inside:avoid; }
+}
