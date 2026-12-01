@@ -1,0 +1,61 @@
+/* Hand-drawn, abstract project motifs. All SVGs are decorative. */
+.project-symbol { display:inline-block; width:32px; height:32px; flex:0 0 auto; vertical-align:middle; color:inherit; overflow:visible; }
+.room-symbol { position:absolute; width:clamp(112px,15vw,224px); height:auto; top:clamp(24px,4vw,64px); right:clamp(22px,4vw,68px); color:var(--project-accent,currentColor); opacity:.12; pointer-events:none; user-select:none; }
+.room-symbol-note { width:clamp(86px,11vw,164px); top:auto; bottom:30px; opacity:.1; }
+.catalogue-symbol { width:32px; height:32px; align-self:center; color:var(--project-accent,currentColor); }
+.button-symbol { width:18px; height:18px; flex:0 0 18px; }
+.catalogue-caption:has(> .catalogue-symbol) { display:grid; grid-template-columns:32px minmax(0,1fr) auto; align-items:center; column-gap:12px; }
+.catalogue-caption:has(> .catalogue-symbol) h3 { min-width:0; }
+.catalogue-caption:has(> .catalogue-symbol) > span { white-space:nowrap; }
+
+:is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button) { display:inline-flex; align-items:center; justify-content:center; gap:9px; border-color:var(--project-accent,#988155); transition:background-color .2s,border-color .2s,box-shadow .2s,transform .2s; }
+:is(body.theme-feng-shui-toolkit,.room-feng-shui-toolkit) :is(.exhibit-link,.deck-buttons button) { border-radius:999px; box-shadow:inset 0 0 0 3px var(--project-paper,#f2ecdf),inset 0 0 0 4px var(--project-edge,#b8a582); }
+:is(body.theme-shan-tang-revival,.room-shan-tang-revival) :is(.exhibit-link,.deck-buttons button) { border-radius:22px 7px 22px 7px; border-bottom-width:2px; }
+:is(body.theme-royal-project,.room-royal-project) :is(.exhibit-link,.deck-buttons button) { border-radius:0; box-shadow:3px 3px 0 -1px var(--project-paper,#dfe7f0),3px 3px 0 0 var(--project-edge,#8ba4bf); }
+:is(body.theme-static-dynamic,.room-static-dynamic) :is(.exhibit-link,.deck-buttons button) { border-radius:3px 16px 5px 13px; border-left-width:3px; }
+:is(body.theme-archive-for-hauntology,.room-archive-for-hauntology) :is(.exhibit-link,.deck-buttons button) { border-radius:1px; border-bottom-width:3px; box-shadow:5px 4px 0 -2px var(--project-edge,#b0a4be); }
+:is(body.theme-through-coast-and-cliffs,.room-through-coast-and-cliffs) :is(.exhibit-link,.deck-buttons button) { border-radius:1px 12px 1px 1px; border-left-width:3px; border-bottom-width:2px; }
+:is(body.theme-wandering-by-tea,.room-wandering-by-tea) :is(.exhibit-link,.deck-buttons button) { border-radius:5px 5px 23px 23px; border-bottom-width:2px; }
+:is(body.theme-treehouse,.room-treehouse) :is(.exhibit-link,.deck-buttons button) { border-radius:20px 20px 3px 3px; border-inline-width:2px; }
+body.theme-feng-shui-toolkit .room-symbol { transform:rotate(22.5deg); }
+body.theme-shan-tang-revival .room-symbol { transform:rotate(-12deg) scaleX(1.12); }
+body.theme-royal-project .room-symbol { transform:rotate(90deg); }
+body.theme-static-dynamic .room-symbol { transform:scaleY(1.12); }
+body.theme-archive-for-hauntology .room-symbol { transform:rotate(-5deg); }
+body.theme-through-coast-and-cliffs .room-symbol { transform:scaleX(1.15); }
+body.theme-wandering-by-tea .room-symbol { transform:rotate(5deg); }
+body.theme-treehouse .room-symbol { transform:scaleY(1.1); }
+@media (hover:hover) and (pointer:fine) {
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { background:var(--project-panel,#faf6ed); border-color:var(--project-accent,#806039); }
+  :is(body.theme-feng-shui-toolkit,.room-feng-shui-toolkit) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:inset 0 0 0 2px var(--project-paper),inset 0 0 0 3px var(--project-accent); }
+  :is(body.theme-shan-tang-revival,.room-shan-tang-revival) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:0 3px 0 -1px var(--project-edge); }
+  :is(body.theme-royal-project,.room-royal-project) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { transform:translate(-1px,-1px); box-shadow:4px 4px 0 -1px var(--project-paper),4px 4px 0 0 var(--project-accent); }
+  :is(body.theme-static-dynamic,.room-static-dynamic) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:inset 3px 0 0 0 var(--project-edge); }
+  :is(body.theme-archive-for-hauntology,.room-archive-for-hauntology) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:7px 5px 0 -2px var(--project-edge); }
+  :is(body.theme-through-coast-and-cliffs,.room-through-coast-and-cliffs) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:3px 3px 0 -1px var(--project-edge); }
+  :is(body.theme-wandering-by-tea,.room-wandering-by-tea) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:0 3px 0 -1px var(--project-edge); }
+  :is(body.theme-treehouse,.room-treehouse) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { box-shadow:inset 2px 0 0 0 var(--project-edge),inset -2px 0 0 0 var(--project-edge); }
+}
+:is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button):focus-visible { outline:2px solid var(--project-accent,currentColor); outline-offset:5px; }
+@media (max-width:600px) {
+  .room-symbol { width:100px; top:22px; right:20px; opacity:.09; }
+  .room-symbol-note { top:auto; bottom:20px; }
+  .catalogue-caption:has(> .catalogue-symbol) { grid-template-columns:32px minmax(0,1fr); column-gap:10px; }
+  .catalogue-caption:has(> .catalogue-symbol) > .catalogue-symbol { grid-row:1 / 3; }
+  .catalogue-caption:has(> .catalogue-symbol) > span { grid-column:2; }
+}
+@media (prefers-reduced-motion:reduce) {
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button) { transition:none; }
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { transform:none; }
+}
+@media (prefers-contrast:more) {
+  .room-symbol { opacity:.07; }
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button) { border-color:currentColor; }
+}
+@media (forced-colors:active) {
+  .room-symbol { display:none; }
+  .project-symbol { color:currentColor; }
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button),
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button):not(:disabled):hover { color:ButtonText; background:ButtonFace; border-color:ButtonText; box-shadow:none; }
+  :is(body[class*='theme-'],.room-cover) :is(.exhibit-link,.deck-buttons button):focus-visible { outline-color:Highlight; }
+}

@@ -1,0 +1,268 @@
+.theme-archive-for-hauntology { --project-accent:#87452f; --project-edge:#ae8064; --project-panel:#f5e8d7; --project-paper:#dfc5ad; }
+.theme-static-dynamic { --project-accent:#526642; --project-edge:#8a9875; --project-panel:#f1f0e3; }
+.theme-treehouse { --project-accent:#435b48; --project-edge:#8b9b83; --project-panel:#edf0e6; }
+@media(min-width:861px) {
+ .catalogue-exhibit { padding-block:28px; }
+ .catalogue-exhibit .exhibit-heading { margin-bottom:24px; }
+ .catalogue-exhibit .exhibit-heading h1,.catalogue-exhibit .exhibit-heading h2 { font-size:clamp(36px,4vw,56px); }
+ .catalogue-exhibit .kicker { margin-bottom:6px; }
+ .catalogue-exhibit .catalogue-item img { height:clamp(90px,16dvh,170px); }
+}
+/* Project-specific spaces: instruments, maps, living sections, material records. */
+.exhibit.room-cover { display:grid; grid-template-columns:1fr 1.25fr; gap:5vw; position:relative; isolation:isolate; align-items:center; padding:clamp(28px,4vw,64px); }
+.room-cover .room-copy { position:relative; z-index:3; min-width:0; border:0; padding:0; }
+.room-copy h1,.room-copy h2 { font-size:clamp(48px,6.7vw,108px); line-height:.98; letter-spacing:-.055em; margin:24px 0; overflow-wrap:break-word; }
+html[lang='zh-CN'] .room-copy h1,html[lang='zh-CN'] .room-copy h2 { font-family:SimSun,'Songti SC',serif; font-size:clamp(46px,6.5vw,104px); line-height:1.15; letter-spacing:.03em; }
+.room-copy .project-subtitle { font-size:18px; max-width:30ch; }
+.room-copy .exhibit-link { gap:12px; margin-top:28px; }
+.room-copy .text-link { display:block; margin-top:16px; }
+.room-cover figure { margin:0; min-width:0; }
+.room-cover img { display:block; width:100%; height:auto; object-fit:contain; }
+.room-cover figcaption,.room-footnote { font-size:14px; letter-spacing:.08em; line-height:1.6; }
+.room-heading { position:relative; z-index:3; flex:none; margin-bottom:18px; }
+.room-heading .kicker { margin-bottom:8px; }
+.room-heading h2 { font-size:clamp(32px,3.4vw,46px); }
+.room-experience { display:flex; flex-direction:column; min-height:720px; padding:28px clamp(24px,5vw,80px); }
+.deck-ready .room-experience,.deck-ready .room-cover { min-height:0; }
+.room-experience figcaption { font-size:14px; line-height:1.65; padding:14px 0 0; }
+.room-experience a:focus-visible,.room-experience button:focus-visible,.pan-viewport:focus-visible { outline:3px solid var(--project-accent); outline-offset:4px; }
+.room-experience button { font-size:16px; min-height:48px; cursor:pointer; }
+.room-experience img { width:100%; height:100%; object-fit:contain; }
+
+/* A brass instrument rests on a circular, ruled work surface. */
+.exhibit.room-feng-shui-toolkit { background:#f3e6c7; background-image:radial-gradient(ellipse at 80% 55%,#b4954933,transparent 55%),repeating-linear-gradient(0deg,transparent 0 4px,#4e361406 4px 5px); grid-template-columns:.85fr 1.35fr; }
+.room-feng-shui-toolkit .room-copy { border-top:2px solid #695226; padding-top:28px; }
+.compass-stage { position:relative; aspect-ratio:1; display:grid; place-items:center; min-width:0; max-height:calc(100dvh - 210px); }
+.compass-rim { position:absolute; inset:0; border-radius:50%; border:1px solid #927539; background:repeating-conic-gradient(from 0deg,#79602f99 0deg .3deg,transparent .3deg 5deg); mask:radial-gradient(transparent 0 65%,#000 65.2% 68%,transparent 68.2%); -webkit-mask:radial-gradient(transparent 0 65%,#000 65.2% 68%,transparent 68.2%); }
+.compass-stage::before,.compass-stage::after { content:''; position:absolute; border:1px solid #b2955a; border-radius:50%; inset:4%; pointer-events:none; }
+.compass-stage::after { inset:9%; border-style:dashed; opacity:.55; }
+.compass-stage figure { width:80%; position:relative; z-index:1; }
+.compass-stage img { mix-blend-mode:multiply; max-height:49dvh; }
+.compass-stage figcaption { text-align:center; margin-top:14px; color:#695226; }
+.theme-feng-shui-toolkit .project-overview { background:#e4d3a9; background-image:repeating-linear-gradient(90deg,#7a5e300d 0 1px,transparent 1px 80px); }
+.theme-feng-shui-toolkit .instrument-room { background:#f7edda; }
+.instrument-room .room-tablist { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+.instrument-room .room-tablist button { border:1px solid #a08348; border-radius:50%; width:clamp(130px,15vw,210px); min-height:60px; background:transparent; color:#5b4321; padding:14px 20px; }
+.instrument-room .room-tablist button[aria-selected='true'] { background:#785b29; color:#fff8e7; box-shadow:inset 0 0 0 5px #f6e4b3,inset 0 0 0 6px #785b29; }
+.instrument-room .room-panels { background:#fcf7eb; padding:20px 34px; border-block:8px solid #8d7045; box-shadow:0 8px 24px #644a2118; }
+
+/* The urban plan becomes the room itself; the title is a map-table label. */
+.exhibit.room-shan-tang-revival { display:block; background:#bed2cb; padding:0; }
+.map-field { position:absolute; inset:0; z-index:-1; }
+.map-field img { height:100%; object-fit:cover; object-position:65% 52%; filter:saturate(.82); }
+.map-field::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,#d9e5d999,transparent 58%); }
+.room-shan-tang-revival .room-copy { margin:4vw; padding:28px 32px 32px; width:40%; background:#f5f4e9ed; border-left:8px solid #2f6961; box-shadow:10px 12px 0 #2f696133; }
+.room-shan-tang-revival .room-copy h1,.room-shan-tang-revival .room-copy h2 { font-size:clamp(42px,5.7vw,88px); }
+.map-inset { position:absolute; right:4vw; bottom:32px; width:26%; background:#f7f6ee; padding:12px; border:1px solid #62887e; box-shadow:0 8px 24px #153f3a22; }
+.map-inset span { display:block; padding:8px 2px 0; font-size:14px; color:#305f55; }
+.theme-shan-tang-revival .project-overview { background:#c7d9cd; }
+.theme-shan-tang-revival .cartography-room { background:#d9e4db; background-image:linear-gradient(#46665c16 1px,transparent 1px),linear-gradient(90deg,#46665c16 1px,transparent 1px); background-size:40px 40px; }
+.cartography-room .room-tabs { display:grid; grid-template-columns:180px 1fr; gap:28px; }
+.cartography-room .room-tablist { display:flex; flex-direction:column; align-self:start; border-top:4px solid #326557; gap:0; }
+.cartography-room .room-tablist button { padding:20px 14px; text-align:left; color:#245447; border:0; border-bottom:1px solid #7e9e91; background:#eaf1e8; }
+.cartography-room .room-tablist button[aria-selected='true'] { background:#316756; color:#fff; box-shadow:6px 0 0 #d6b05c; }
+.cartography-room .room-panels { background:#fcfcf5; border:1px solid #729486; padding:18px; box-shadow:12px 12px 0 #527b6022; }
+
+/* Royal Project: an ultramarine register with red rules. */
+.exhibit.room-royal-project { color:#fff; background:#193bb5; background-image:linear-gradient(#cedaff16 1px,transparent 1px),linear-gradient(90deg,#cedaff16 1px,transparent 1px); background-size:54px 54px; grid-template-columns:.95fr 1.1fr; padding-bottom:65px; }
+.exhibit.room-royal-project .kicker,.room-royal-project .project-date,.room-royal-project .project-place { color:#e5eaff; }
+.room-royal-project .room-copy h1,.room-royal-project .room-copy h2 { font-weight:500; letter-spacing:-.06em; }
+.royal-map { align-self:stretch; min-height:0; border:1px solid #c3cfff70; padding:16px; background:#1235a7; box-shadow:16px 16px 0 #ed624e; }
+.royal-map img { height:100%; max-height:calc(100dvh - 260px); }
+.royal-register { position:absolute; bottom:0; left:0; right:0; display:flex; justify-content:space-between; background:#ef6b52; color:#1b2c64; padding:12px 4vw; font-size:14px; letter-spacing:.15em; }
+.theme-royal-project .project-overview { background:#e0e8ff; background-image:linear-gradient(#254cb015 1px,transparent 1px),linear-gradient(90deg,#254cb015 1px,transparent 1px); background-size:54px 54px; }
+.theme-royal-project .registry-room { background:#dce5ff; }
+.registry-room .room-tablist { display:grid; grid-template-columns:repeat(3,1fr); gap:0; }
+.registry-room .room-tablist button { background:#f0f4ff; border:1px solid #1c43a1; color:#163a95; padding:14px 22px; text-align:left; }
+.registry-room .room-tablist button[aria-selected='true'] { background:#1a3db4; color:#fff; border-bottom:6px solid #ec6c52; }
+.registry-room .room-panels { padding:18px; background:#fff; border:1px solid #1c43a1; border-top:0; }
+
+/* A wide landscape drawing carries the living infrastructure proposal. */
+.exhibit.room-static-dynamic { display:block; background:#d5d0be; background-image:repeating-linear-gradient(90deg,transparent 0 13%,#6e716525 13% calc(13% + 1px)); }
+.room-static-dynamic .room-copy { width:48%; }
+.room-static-dynamic .room-copy h1,.room-static-dynamic .room-copy h2 { font-size:clamp(44px,6vw,94px); }
+.living-landscape { position:absolute; left:38%; right:0; top:0; bottom:0; z-index:-1; overflow:hidden; border-left:1px solid #6f715c; }
+.living-landscape img { height:100%; width:100%; object-fit:cover; object-position:70% center; }
+.living-landscape::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,#d5d0be,transparent 28%); }
+.room-static-dynamic .room-footnote { position:absolute; bottom:24px; right:32px; padding:10px 16px; color:#3e4b32; background:#e7e6d8e8; }
+.theme-static-dynamic .project-overview { background:#d3d4c2; border-left:12px solid #647453; }
+.theme-static-dynamic .living-room { background:#e4e4d7; }
+.living-room .pan-track figure { border-top:6px solid #68734f; background:#f6f4e9; }
+
+/* Built matter and drawings overlap like an open archive. */
+.exhibit.room-archive-for-hauntology { background:#b85e43; background-image:repeating-linear-gradient(0deg,transparent 0 76px,#663c291c 77px 78px); color:#fff6e8; grid-template-columns:.8fr 1.3fr; }
+.exhibit.room-archive-for-hauntology .kicker,.room-archive-for-hauntology .project-date,.room-archive-for-hauntology .project-place { color:#fff0d9; }
+.room-archive-for-hauntology .room-copy h1,.room-archive-for-hauntology .room-copy h2 { font-size:clamp(46px,5.7vw,88px); }
+.archive-collage { position:relative; min-height:480px; height:100%; display:grid; align-content:center; }
+.collage-built { width:90%; padding:14px 14px 8px; background:#efe2c9; color:#634b34; transform:rotate(-4deg); box-shadow:8px 14px 0 #63341d30; }
+.collage-built figcaption { padding:10px 0; }
+.collage-drawing { position:absolute; width:58%; right:0; bottom:4%; border:12px solid #eee9d9; transform:rotate(7deg); box-shadow:0 10px 30px #43271444; }
+.theme-archive-for-hauntology .project-overview { background:#e5ccb0; }
+.theme-archive-for-hauntology .material-room { background:#d8bba0; background-image:radial-gradient(#6b45251c .7px,transparent 1px); background-size:6px 6px; }
+.material-cabinet { flex:1; min-height:400px; display:grid; grid-template-columns:190px 1fr; gap:50px; }
+.cabinet-tabs { display:flex; flex-direction:column; gap:12px; align-self:start; }
+.cabinet-tabs button { background:#f3e8d7; color:#68452f; border:1px solid #8d6650; padding:16px 20px; text-align:left; box-shadow:4px 4px 0 #7d54341a; }
+.cabinet-tabs button[aria-pressed='true'] { background:#8d452f; color:#fff5e3; transform:translateX(10px); }
+.cabinet-sheets { position:relative; min-height:380px; margin:12px 30px 22px 0; }
+.archive-sheet { position:absolute; inset:0; display:grid; grid-template-rows:minmax(0,1fr) auto; background:#f5eee1; padding:18px; border:1px solid #99745a; box-shadow:0 8px 22px #5a392329; transform:translate(14px,8px) rotate(3deg); z-index:1; transition:transform .35s ease,box-shadow .35s ease; }
+.archive-sheet:nth-child(2) { transform:translate(-10px,4px) rotate(-4deg); }
+.archive-sheet:nth-child(3) { transform:translate(28px,-8px) rotate(5deg); }
+.archive-sheet.is-front { z-index:3; transform:translate(0,0) rotate(0); box-shadow:0 15px 28px #5a392344; }
+.archive-sheet:not(.is-front) { pointer-events:none; }
+.archive-sheet a { display:block; min-height:0; }
+
+/* Coast: a cut through a blue horizon, followed by a horizontal reading path. */
+.exhibit.room-through-coast-and-cliffs { background:#d3e1df; background-image:linear-gradient(0deg,#385d71 0 22%,#d3e1df 22% 100%); grid-template-columns:1fr 1fr; padding-bottom:100px; }
+.room-through-coast-and-cliffs .room-copy { padding-right:3vw; }
+.room-through-coast-and-cliffs .room-copy h1,.room-through-coast-and-cliffs .room-copy h2 { font-size:clamp(42px,6.2vw,96px); }
+.cliff-section { height:100%; min-height:0; align-self:stretch; transform:rotate(-5deg); background:#e4d5b8; padding:15px; border-left:10px solid #8e7862; box-shadow:16px 16px 0 #173d5133; }
+.cliff-section img { height:100%; max-height:calc(100dvh - 280px); }
+.coast-horizon { position:absolute; left:0; right:0; bottom:11%; border-top:1px solid #c2d3d5; pointer-events:none; }
+.theme-through-coast-and-cliffs .project-overview { background:#d4e3e2; border-bottom:10px solid #3a5e70; }
+.theme-through-coast-and-cliffs .coastal-room { background:#bccfd1; }
+.coastal-room .pan-track { border-bottom:12px solid #456b79; padding-bottom:14px; }
+.coastal-room .pan-track figure { background:#f5eedf; }
+.pan-work { flex:1; display:flex; flex-direction:column; min-height:380px; }
+.pan-viewport { flex:1; overflow-x:auto; overflow-y:hidden; overscroll-behavior-x:contain; scrollbar-width:thin; min-height:300px; }
+.pan-track { display:flex; gap:30px; height:100%; width:max-content; padding:0 10px 10px 0; }
+.pan-track figure { flex:none; width:clamp(550px,72vw,1250px); height:100%; min-height:300px; display:grid; grid-template-rows:minmax(0,1fr) auto; padding:20px; }
+.pan-track figure a { display:block; min-height:0; }
+.coastal-room .pan-track figure:first-child { width:clamp(320px,40vw,650px); }
+.pan-control { display:flex; gap:24px; align-items:center; padding-top:18px; font-size:14px; }
+.pan-control input { flex:1; min-width:100px; accent-color:var(--project-accent); height:32px; cursor:ew-resize; }
+
+/* Tea: two garden plans on a folding paper screen; poems retain their own light. */
+.exhibit.room-wandering-by-tea { grid-template-columns:.6fr 1.4fr; background:#ebe0c5; background-image:repeating-linear-gradient(90deg,transparent 0 38px,#7a6c4820 39px 40px); border-inline:18px solid #756649; }
+.room-wandering-by-tea .room-copy { padding:24px 0; }
+html[lang='zh-CN'] .room-wandering-by-tea .room-copy h1,html[lang='zh-CN'] .room-wandering-by-tea .room-copy h2 { font-size:clamp(52px,6.5vw,100px); max-width:2.5em; line-height:1.3; letter-spacing:.16em; }
+.garden-screens { display:grid; gap:24px; grid-template-columns:1fr 1fr; align-items:center; }
+.garden-screens figure { background:#faf7e9; padding:20px 16px; border-block:14px solid #746343; border-inline:1px solid #bcad8e; box-shadow:8px 8px 0 #9b88542b; min-height:300px; display:flex; flex-direction:column; justify-content:center; }
+.garden-screens figure:nth-child(2) { margin-top:70px; }
+.garden-screens img { mix-blend-mode:multiply; }
+.garden-screens figcaption { text-align:center; padding-top:24px; color:#6b5a3b; letter-spacing:.3em; }
+.theme-wandering-by-tea .project-overview { background:#f1ebd9; background-image:repeating-linear-gradient(90deg,transparent 0 70px,#8a734212 70px 71px); }
+
+/* The scan's broken edge becomes the central object, with separate field photos. */
+.exhibit.room-treehouse { grid-template-columns:1.5fr .8fr; background:#b6beb0; background-image:linear-gradient(#3b504a1a 1px,transparent 1px),linear-gradient(90deg,#3b504a1a 1px,transparent 1px); background-size:80px 80px; }
+.root-specimen { position:relative; margin-left:-5vw!important; width:calc(100% + 7vw); }
+.root-specimen img { mix-blend-mode:multiply; max-height:70dvh; }
+.room-treehouse .room-copy { border-block:1px solid #526252; padding-block:28px; }
+.survey-stamp { position:absolute; left:4vw; bottom:26px; border:1px solid #58644e; padding:12px 18px; font-size:14px; letter-spacing:.12em; color:#374734; }
+.theme-treehouse .project-overview { background:#cdd1c4; }
+.theme-treehouse .model-exhibit { background:#b8c1b5; }
+.theme-treehouse .excavation-room { background:#e1e2d5; }
+.field-pair { display:grid; grid-template-columns:.8fr 1.2fr; gap:38px; flex:1; min-height:380px; }
+.field-pair figure { display:grid; grid-template-rows:minmax(0,1fr) auto; background:#f6f5e8; padding:16px; border:1px solid #99a08c; }
+.field-pair figure > a { min-height:0; }
+.field-pair strong { font-size:16px; display:block; margin-bottom:6px; }
+.field-pair p { font-size:14px; }
+
+/* Shared readable interaction foundation. */
+.room-tabs { flex:1; display:flex; flex-direction:column; gap:20px; min-height:380px; }
+.room-panels { flex:1; min-width:0; min-height:300px; }
+.room-panels > figure { height:100%; display:grid; grid-template-rows:minmax(200px,1fr) auto; }
+.room-panels > figure[hidden] { display:none; }
+.room-panels figure > a { min-height:0; display:block; }
+.room-panels img { max-height:48dvh; }
+.project-exhibition .plate-exhibit { border-left:8px solid var(--project-accent); }
+.room-cover .room-symbol { color:currentColor; opacity:.12; }
+.room-shan-tang-revival .room-symbol { color:#275c4d; opacity:.45; }
+.room-treehouse .room-symbol { color:#435843; opacity:.28; }
+
+@media(min-width:861px) and (max-height:720px) {
+ .room-copy h1,.room-copy h2 { font-size:50px!important; margin:18px 0; }
+ .room-copy .kicker { margin-bottom:8px; }
+ .room-copy .project-subtitle { font-size:16px; }
+ .room-copy .exhibit-link { margin-top:18px; }
+ .room-shan-tang-revival .room-copy { margin:24px; padding:20px; }
+ .archive-collage { min-height:350px; }
+ .garden-screens figure { min-height:250px; }
+}
+@media(max-width:1000px) { .room-copy h1,.room-copy h2 { font-size:54px; } .material-cabinet { gap:30px; grid-template-columns:150px 1fr; } .cartography-room .room-tabs { grid-template-columns:145px 1fr; gap:18px; } }
+@media(max-width:860px) {
+ .exhibit.room-cover { grid-template-columns:1fr; gap:32px; align-content:start; padding:28px 24px 40px; }
+ .room-copy h1,.room-copy h2,html[lang='zh-CN'] .room-copy h1,html[lang='zh-CN'] .room-copy h2 { font-size:48px; }
+ .room-cover .room-copy { width:auto; margin:0; }
+ .room-copy .project-subtitle { max-width:none; }
+ .compass-stage { width:100%; max-height:none; }
+ .compass-stage img { max-height:none; }
+ .room-shan-tang-revival .room-copy { padding:24px; background:#f5f4e9f2; }
+ .map-inset { position:relative; width:65%; margin:80px 0 0 auto; right:auto; bottom:auto; }
+ .royal-map { height:420px; }
+ .royal-map img { max-height:none; }
+ .exhibit.room-royal-project { padding-bottom:68px; }
+ .royal-register { gap:10px; font-size:12px; }
+ .exhibit.room-static-dynamic { display:grid; }
+ .living-landscape { position:relative; inset:auto; z-index:0; margin-inline:-24px!important; min-height:300px; }
+ .living-landscape img { object-fit:contain; }
+ .living-landscape::after { display:none; }
+ .room-static-dynamic .room-footnote { position:static; padding:0; }
+ .archive-collage { height:400px; min-height:0; }
+ .collage-built { width:84%; }
+ .collage-drawing { width:50%; bottom:0; }
+ .exhibit.room-through-coast-and-cliffs { background:linear-gradient(#d3e1df 0 72%,#385d71 72%); padding-bottom:60px; }
+ .cliff-section { height:500px; width:90%; margin:auto!important; }
+ .cliff-section img { max-height:none; }
+ .exhibit.room-wandering-by-tea { border-inline-width:10px; }
+ html[lang='zh-CN'] .room-wandering-by-tea .room-copy h1,html[lang='zh-CN'] .room-wandering-by-tea .room-copy h2 { max-width:none; font-size:48px; }
+ .garden-screens { gap:16px; }
+ .garden-screens figure { padding:16px 10px; min-height:230px; }
+ .garden-screens figure:nth-child(2) { margin-top:40px; }
+ .root-specimen { width:100%; margin:0!important; order:2; }
+ .room-treehouse .room-copy { order:1; padding:24px 0; }
+ .survey-stamp { position:static; order:3; width:fit-content; }
+ .room-experience { padding:28px 24px; }
+ .room-heading h2 { font-size:34px; }
+ .cartography-room .room-tabs { display:flex; }
+ .cartography-room .room-tablist { flex-direction:row; flex-wrap:wrap; }
+ .cartography-room .room-tablist button { flex:1 1 40%; padding:12px; }
+ .cartography-room .room-tablist button[aria-selected='true'] { box-shadow:none; }
+ .instrument-room .room-tablist { gap:8px; }
+ .instrument-room .room-tablist button { width:auto; flex:1 1 100px; padding:12px; border-radius:24px; font-size:14px; }
+ .instrument-room .room-panels { padding:12px; }
+ .registry-room .room-tablist { grid-template-columns:1fr; }
+ .registry-room .room-tablist button { padding:12px; }
+ .room-panels { min-height:320px; }
+ .room-panels img { max-height:55dvh; }
+ .pan-work { min-height:430px; flex:none; height:60dvh; }
+ .pan-track figure { width:86vw; padding:14px; }
+ .coastal-room .pan-track figure:first-child { width:75vw; }
+ .pan-control { display:block; }
+ .pan-control span { display:block; }
+ .pan-control input { width:100%; margin-top:8px; }
+ .material-cabinet { display:flex; flex-direction:column; gap:20px; min-height:500px; }
+ .cabinet-tabs { flex-direction:row; flex-wrap:wrap; gap:8px; }
+ .cabinet-tabs button { font-size:14px; padding:10px 12px; }
+ .cabinet-tabs button[aria-pressed='true'] { transform:none; }
+ .cabinet-sheets { min-height:360px; height:55dvh; margin-right:18px; }
+ .archive-sheet { padding:12px; }
+ .field-pair { grid-template-columns:1fr; min-height:0; }
+ .field-pair figure { grid-template-rows:minmax(280px,45dvh) auto; }
+}
+@media(prefers-reduced-motion:reduce) { .archive-sheet,.room-cover * { transition:none!important; animation:none!important; } }
+@media print {
+ .exhibit.room-cover { display:block!important; background:#fff!important; color:#222!important; }
+ .room-cover .room-copy { width:auto; }
+ .room-cover .kicker,.room-cover .project-date,.room-cover .project-place { color:#333; }
+ .map-field,.living-landscape,.royal-register,.survey-stamp { position:static; }
+ .room-cover figure,.map-inset { position:static; max-width:100%; transform:none; }
+ .room-tabs,.cartography-room .room-tabs,.material-cabinet,.field-pair { display:block; }
+ .room-panels > figure,.room-panels > figure[hidden],.archive-sheet { position:static!important; display:block!important; height:auto!important; transform:none; break-inside:avoid; }
+ .room-tablist,.cabinet-tabs,.pan-control,.compass-rim,.room-symbol,.coast-horizon { display:none!important; }
+ .pan-viewport { overflow:visible; }
+ .pan-track { display:block; width:auto; height:auto; }
+ .pan-track figure,.coastal-room .pan-track figure:first-child { width:100%; height:auto; }
+ .room-experience img,.pan-track img { height:auto; max-height:60vh; }
+}
+
+.exhibit.room-royal-project a:focus-visible,.exhibit.room-archive-for-hauntology a:focus-visible { outline:3px solid #ffe4b1; outline-offset:5px; }
+
+/* Motifs remain visible beside the imagery, and the embedded scan gets the space. */
+@media(min-width:861px) {
+ .room-through-coast-and-cliffs > .room-symbol { top:auto; bottom:24px; left:4vw; right:auto; width:100px; color:#e7f1ef; opacity:.4; z-index:1; }
+ .room-static-dynamic > .room-symbol { left:4vw; right:auto; top:26px; width:100px; opacity:.24; }
+ .room-archive-for-hauntology > .room-symbol { top:auto; bottom:24px; left:4vw; right:auto; width:100px; opacity:.3; }
+ .theme-treehouse .model-exhibit { padding:24px 40px; }
+ .theme-treehouse .model-exhibit .exhibit-heading { margin-bottom:16px; }
+ .theme-treehouse .model-exhibit .exhibit-heading .kicker { margin-bottom:6px; }
+}
