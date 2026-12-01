@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="榕树凹树屋的交互式场地扫描。旋转、缩放，观察树根、石墙与路径的空间关系。">
+<meta name="theme-color" content="#edede7">
+<title>树屋 · 场地扫描 — 向麟予</title>
+<link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+<div class="viewer-shell">
+  <header class="viewer-head">
+    <div><p class="kicker">TREEHOUSE / YUNG SHUE AU</p><h1 data-i18n="title">树屋 · 场地扫描</h1></div>
+    <a id="back-link" href="/zh/work/treehouse/" target="_top" data-i18n="back">返回项目</a>
+  </header>
+  <main class="stage" id="stage" aria-label="树屋三维扫描查看器">
+    <div class="stage-grid" aria-hidden="true"></div>
+    <img class="scan-poster" src="./poster.jpg" alt="榕树凹树屋场地扫描的轴测预览" id="poster">
+    <div class="stage-label"><span class="label-rule"></span><p data-i18n="scan">场地扫描<br>树根 / 石墙 / 路径</p></div>
+    <div class="load-state" id="load-state" role="status" aria-live="polite">
+      <span id="load-text">正在展开场地扫描…</span>
+      <progress id="progress" max="100" aria-label="模型载入进度"></progress>
+    </div>
+    <div class="zoom-controls" aria-label="缩放">
+      <button type="button" id="zoom-in" aria-label="放大" title="放大" disabled>+</button>
+      <button type="button" id="zoom-out" aria-label="缩小" title="缩小" disabled>−</button>
+    </div>
+    <p class="gesture-hint" id="gesture-hint" data-i18n="gesture">拖动旋转 · 双指缩放 · 方向键调整视角</p>
+  </main>
+  <footer class="viewer-foot">
+    <div class="control-row">
+      <div class="control-group" role="group" aria-label="视角">
+        <button type="button" data-view="perspective" aria-pressed="true" disabled data-i18n="perspective">斜视</button>
+        <button type="button" data-view="top" aria-pressed="false" disabled data-i18n="top">俯视</button>
+        <button type="button" data-view="reverse" aria-pressed="false" disabled data-i18n="reverse">另一侧</button>
+      </div>
+      <div class="control-group" role="group" aria-label="显示方式">
+        <button type="button" data-mode="texture" aria-pressed="true" disabled data-i18n="texture">实景</button>
+        <button type="button" data-mode="clay" aria-pressed="false" disabled data-i18n="clay">白模</button>
+        <button type="button" data-mode="wire" aria-pressed="false" disabled data-i18n="wire">线框</button>
+      </div>
+      <button type="button" id="reset" disabled data-i18n="reset">重置视角</button>
+    </div>
+    <p class="record-note" data-i18n="note">榕树凹，香港沙头角。由场地扫描转制的轻量模型，保留真实纹理与扫描边界。</p>
+  </footer>
+</div>
+<noscript><p class="noscript-note">开启 JavaScript 后可旋转和缩放模型。上方保留静态扫描预览。</p></noscript>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

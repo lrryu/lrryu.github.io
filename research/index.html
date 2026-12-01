@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -24,7 +24,8 @@
 <meta name="twitter:title" content="Research — Linyu Xiang">
 <meta name="twitter:description" content="Research on urban perception, vision-language models, and the validity of machine measurement.">
 <meta name="twitter:image" content="https://lrryu.github.io/static/og.jpg">
-<link rel="stylesheet" href="/assets/css/style.css?v=054607f7">
+<link rel="stylesheet" href="/assets/css/style.css?v=3c79992a">
+<link rel="stylesheet" href="/assets/css/exhibition.css?v=3c79992a">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Linyu Xiang","alternateName":"向麟予","url":"https://lrryu.github.io/","email":"mailto:laxiang@connect.hku.hk","jobTitle":"Landscape architect and researcher","description":"Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Hong Kong"},"knowsAbout":["urban perception","street-view imagery","vision-language models","geospatial mechanistic interpretability","landscape architecture"],"sameAs":["https://lrryu.github.io/Seeing-and-Assuming-Named/"]}
 </script>
@@ -58,148 +59,31 @@
 </header>
 
 <main id="main" tabindex="-1">
-<section class="page-head research-head">
-  <div class="wrap">
-    <p class="eyebrow">Research</p>
-    <h1>Which view measures which city?</h1>
-    <p class="page-lead">One programme, three strands. The object is always a measurement: a street-level image, a model output, an index value — each a claim about a place, made by an instrument with assumptions.</p>
-  </div>
+<div class="exhibition" data-deck>
+<section class="exhibit research-overview" id="question" data-slide data-slide-title="Research overview" data-transition="fade" tabindex="-1">
+ <div class="exhibit-intro"><p class="kicker">Research</p><h1>Study &amp; proposal</h1><p>One empirical study and one research proposal. The proposed follow-up studies have not started.</p></div>
+ <div class="research-pair" id="strands"><a class="research-panel" href="#output" data-deck-link><p class="kicker">Journal manuscript · Under review</p><h2>Source-attribution audit</h2><p>A study of VLM land-use readings across 5,000 Shenzhen street-view points, with a 668-point comparison across three model families.</p></a><a class="research-panel" href="#programme" data-deck-link><p class="kicker">Research proposal · Not started</p><h2>Which Urban Readings Can Be Trusted?</h2><p>A proposed programme on what large models add to urban records, what scalar indicators omit, and when those differences affect street-level decisions.</p></a></div>
 </section>
-
-<nav class="section-nav" aria-label="Research sections" data-section-nav>
-  <div class="wrap section-nav-inner">
-    <a href="#question">Question</a>
-    <a href="#strands">Three strands</a>
-    <a href="#output">Selected output</a>
-    <a href="#method">Method</a>
-  </div>
-</nav>
-
-<section class="section section--flush" id="question">
-  <div class="wrap program-grid">
-    <div>
-      <p class="label">The question</p>
-      <p class="pull program-pull">The instrument is part of the object.</p>
-    </div>
-    <div class="prose-sm">
-      <p>Urban measurement is moving from instruments we can inspect to instruments we mostly cannot. A vision-language model reads a street and returns a label; a rendered view replaces a photograph; an index turns both into a single number. Each step adds scale and removes a way to check what the number is made of.</p>
-      <p>The programme asks a single question in three forms. Where does a model’s answer come from — the image or the place name? Which view can legitimately stand for which construct? And what may an indicator do once it enters a decision? The order matters: attribution makes the model observable, view-conditioned validity makes the measurement comparable, and decision-level work states the range within which the number can be used.</p>
-    </div>
-  </div>
+<section class="exhibit paper-exhibit" id="output" data-slide data-slide-title="Empirical study" data-transition="rise" tabindex="-1">
+ <div id="strand-01"><p class="kicker">Journal manuscript · Under review</p><h2>A source-attribution audit of vision-language models for urban land-use mapping from street view imagery</h2><p class="paper-authors">Linyu Xiang†, Haoran Tang†, Junnan Chen, Shengyao Tan, Yiyang Yang*<br>† Shared first authorship. * Corresponding author.</p><p>This study examines how vision-language-model land-use readings vary across Shenzhen streets. It combines model outputs, internal-state readouts, and road-network analysis. The current methodological review identifies the city-wide readout as an answer-conditioned text-replay signal: it compares states associated with answers generated under different input conditions, rather than directly measuring visual contribution inside a multimodal forward pass.</p></div>
+ <aside class="paper-scope"><h3>Scope &amp; status</h3><p>Under review at Sustainable Cities and Society, 2026</p><p class="exhibit-note">One land-use task. Qwen3-VL-8B provides the 5,000-point Shenzhen field; the three-model comparison uses a 668-point subset.</p><p class="exhibit-note">The latest methodological review is dated 18 November 2026. Revised analyses have not been fully merged into the submitted manuscript; this page therefore reports qualitative findings and scope rather than the superseded figure values.</p><p class="exhibit-note">The submitted manuscript retains its formal title. This page reflects the methodological review through 18 November 2026; revised analyses are not yet fully incorporated into that manuscript.</p><div class="exhibit-actions"><a class="exhibit-link" href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">Request manuscript</a><a class="text-link" href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">Project archive</a></div><p class="exhibit-note">The linked project archive presents the earlier submitted version. Its figures and mechanistic interpretation do not yet include the subsequent review.</p></aside>
 </section>
-
-<section class="section" id="strands">
-  <div class="wrap">
-    <header class="section-head">
-      <h2>Three strands</h2>
-      <span class="count">01–03</span>
-    </header>
-    <div class="strand-grid">
-      <article class="strand" id="strand-01">
-        <p class="meta"><span>01</span><span>Journal article · Submitted</span></p>
-        <h3>Seeing and Assuming</h3>
-        <p class="strand-formal">A source-attribution audit of vision-language models for urban land-use mapping from street view imagery</p>
-        <p>A per-location audit of what a vision-language model sees versus what it assumes from the place name — 5,000 street-view points, three open-weight architectures, one spatial field.</p>
-      </article>
-      <article class="strand" id="strand-02">
-        <p class="meta"><span>02</span><span>Doctoral programme · In development</span></p>
-        <h3>Which View Measures Which City</h3>
-        <p class="strand-formal">View-conditioned validity for AI-derived urban measurement</p>
-        <p>A programme on measurement validity across views: street level, window level, aerial, and rendered. Which view can stand for which construct, and under what conditions?</p>
-      </article>
-      <article class="strand" id="strand-03">
-        <p class="meta"><span>03</span><span>Applied pilot · In development</span></p>
-        <h3>A Perceptual Layer for Urban Indices</h3>
-        <p class="strand-formal">Turning audited street-level perception into index-compatible indicators</p>
-        <p>An applied pilot for the Shenzhen Urban Index: turning audited street-level perception into indicators that carry their provenance.</p>
-      </article>
-    </div>
-  </div>
+<section class="exhibit methods-exhibit" id="method" data-slide data-slide-title="Method" data-transition="reveal" tabindex="-1">
+ <div class="exhibit-heading"><div><p class="kicker">Empirical study</p><h2>Method &amp; evidence</h2></div></div>
+ <div class="method-cards"><div class="method-card"><h3>Generate paired answers</h3><p>Compare answers generated with and without street-view imagery and district text. The Shenzhen study covers 5,000 points; a 668-point subset supports the three-model comparison.</p></div><div class="method-card"><h3>Replay the answers as text</h3><p>Read internal states when generated answers are replayed as text. The condition contrast measures image-mediated answer changes, not a direct share of visual evidence in multimodal inference.</p></div><div class="method-card"><h3>Compare on the road network</h3><p>Map readings and reference disagreements onto Shenzhen streets. Compare spatial patterns with district, answer-class, and answer-text controls, and examine the use of readings for verification sampling.</p></div></div>
+<p class="exhibit-note method-version-note">The submitted manuscript retains its formal title. This page reflects the methodological review through 18 November 2026; revised analyses are not yet fully incorporated into that manuscript.</p> <p class="exhibit-note">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [Manuscript under review]. Sustainable Cities and Society.</p>
 </section>
-
-<section class="section selected-output" id="output">
-  <div class="wrap">
-    <p class="label">Selected output</p>
-    <div class="output-grid">
-      <div class="output-copy">
-        <p class="meta"><span>Journal article · Submitted</span><span>Sustainable Cities and Society, 2026</span></p>
-        <h2>Seeing and Assuming</h2>
-        <p class="formal">A source-attribution audit of vision-language models for urban land-use mapping from street view imagery</p>
-        <p class="output-authors">Linyu Xiang†, Haoran Tang†, Junnan Chen, Shengyao Tan, Yiyang Yang*<span>† Shared first authorship. * Corresponding author.</span></p>
-        <div class="abstract-box">
-          <p>Urban land-use inventories are a shared input to transport, infrastructure, and environmental models, and vision-language models increasingly produce them from street-view imagery and a prompt carrying the place name. Output-level accuracy summarizes source reliance as an aggregate property of the model, obscuring where the observed street moves the internal representation away from the text-only baseline. We introduce an internal source-attribution audit that measures how far the visual input shifts penultimate residual-stream states beyond that baseline. Mapped across 5,000 locations in Shenzhen, internal source reliance is spatially non-stationary: location prompts set a district-wide baseline, and within the same district and predicted class, visual displacement still clusters along the road network. The audit separates model-induced spatial priors from observed streetscape evidence.</p>
-        </div>
-        <div class="output-links">
-          <a href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">Project page ↗</a>
-          <a href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">Manuscript on request</a>
-        </div>
-      </div>
-      <figure class="output-fig">
-        <img class="" src="/static/img/field-card-1000.jpg"
-  srcset="/static/img/field-card-700.webp 700w, /static/img/field-card-800.webp 800w, /static/img/field-card-1000.webp 1000w"
-  sizes="(min-width: 980px) 38vw, 92vw" width="1000" height="392"
-  alt="Internal source-attribution field, Shenzhen" loading="lazy" decoding="async">
-        <figcaption>Internal source-attribution field across 5,000 street-view points in Shenzhen.</figcaption>
-      </figure>
-    </div>
-
-    <div class="output-findings">
-      <div class="output-finding">
-        <p class="stat">+0.090</p>
-        <p class="stat-label">residual network Moran’s I</p>
-        <p>Source reliance is spatially structured. Raw network Moran’s I is +0.632; removing district means gives +0.584, then answer-class means +0.351. After both, the field still clusters at +0.090 (z = +2.73, p = 0.006), concentrated at 100–200 m network distance.</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">+0.140 SD</p>
-        <p class="stat-label">through-road effect</p>
-        <p>Urban form predicts where the image matters. Through-roads show a +0.140 SD shift relative to local streets after district and class controls (95% CI +0.088 to +0.191). POI intensity is negative (−0.026); built density attenuates to zero once POI intensity enters.</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">cos 0.688</p>
-        <p class="stat-label">Boston direction transfer</p>
-        <p>The direction transfers. On a 640-point Boston sample, an independently estimated source-attribution axis reaches cosine similarity 0.688 with the Shenzhen axis. Image-quality indicators explain 0.2% of the transferred reading; the answer partition explains 40%.</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">49.0%</p>
-        <p class="stat-label">disagreement, top residual quartile</p>
-        <p>The audit prioritizes verification. Within predicted residential areas, the highest-residual quartile disagrees with the external reference layer 49.0% of the time, versus 32.1% in the lowest quartile (OR 1.99). The internal reading gives an ordering for human checks, not another accuracy score.</p>
-      </div>
-    </div>
-
-    <div class="output-figures">
-      <figure class="figure">
-        <img class="" src="/static/img/fig-spatial-field-1600.jpg"
-  srcset="/static/img/fig-spatial-field-800.webp 800w, /static/img/fig-spatial-field-900.webp 900w, /static/img/fig-spatial-field-1600.webp 1600w"
-  sizes="(min-width: 980px) 44vw, 92vw" width="1600" height="1264"
-  alt="Road-network fields after sequential conditioning. After district and class means are removed (d), local clustering remains at +0.090." loading="lazy" decoding="async">
-        <figcaption><span class="fig-num">Figure 2</span> Road-network fields after sequential conditioning. After district and class means are removed (d), local clustering remains at +0.090.</figcaption>
-      </figure>
-      <figure class="figure">
-        <img class="" src="/static/img/fig-urban-form-1600.jpg"
-  srcset="/static/img/fig-urban-form-800.webp 800w, /static/img/fig-urban-form-900.webp 900w, /static/img/fig-urban-form-1600.webp 1600w"
-  sizes="(min-width: 980px) 44vw, 92vw" width="1600" height="1099"
-  alt="Morphological gradients: through-roads versus local streets, across building-density brackets." loading="lazy" decoding="async">
-        <figcaption><span class="fig-num">Figure 3</span> Morphological gradients: through-roads versus local streets, across building-density brackets.</figcaption>
-      </figure>
-    </div>
-
-    <p class="cite-line">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [Manuscript submitted for publication]. Sustainable Cities and Society.</p>
-  </div>
+<section class="exhibit proposal-exhibit" id="programme" data-slide data-slide-title="Research proposal" data-transition="rise" tabindex="-1">
+ <div id="strand-02"><p class="kicker">Research proposal · Not started</p><h2>Which Urban Readings Can Be Trusted?</h2><p>From High-Dimensional Representations to Actionable Urban Indicators</p></div>
+ <div class="proposal-notes"><p>A proposed programme on what large models add to urban records, what scalar indicators omit, and when those differences affect street-level decisions.</p><p>Primary research focuses on the mechanistic interpretability of vision-language models on urban recognition tasks, and on the value and potential of multimodal models in built-environment research and practice.</p><p>The empirical study examines VLM land-use readings in Shenzhen. The proposal would extend this foundation to information gain, spatial diagnostics, and the decision value of urban indicators.</p><p class="exhibit-note">This is a proposed programme. Follow-on studies have not started and are not presented as completed or ongoing projects.</p><a class="text-link" href="mailto:laxiang@connect.hku.hk?subject=Research%20proposal">Discuss the proposal</a></div>
 </section>
-
-<section class="section" id="method">
-  <div class="wrap narrow">
-    <p class="label">Method</p>
-    <p class="pull">The instrument is part of the object.</p>
-    <p class="note">Across the strands the method moves in one direction: from reading a model’s internal state, to testing whether that reading holds across views, to asking what an indicator may legitimately do in a decision. Each step depends on the auditability of the one before it.</p>
-    <div class="method-links">
-      <a class="arrow-link " href="/work/"><span>Design work</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="arrow-link " href="/cv/"><span>CV</span><span class="arrow" aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
+</div>
 </main>
-
+<div class="deck-controls" aria-label="Presentation controls">
+  <p class="deck-status" data-deck-status aria-live="polite" aria-atomic="true"></p>
+  <div class="deck-position"><span data-deck-count></span><span class="deck-hint">Scroll or use arrow keys</span></div>
+  <div class="deck-buttons"><button type="button" data-deck-prev>Previous</button><button type="button" data-deck-next>Next</button></div>
+</div>
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-top">
@@ -225,6 +109,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=054607f7" defer></script>
+<script src="/assets/js/main.js?v=3c79992a" defer></script>
+<script src="/assets/js/deck.js?v=3c79992a" defer></script>
+<script src="/assets/js/model_embed.js?v=3c79992a" defer></script>
 </body>
 </html>

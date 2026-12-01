@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>研究 — 向麟予</title>
+<title>研究 — Linyu Xiang</title>
 <meta name="description" content="城市感知、视觉语言模型与机器测量效度的研究。">
 <meta name="theme-color" content="#F3F4F5">
 <meta name="author" content="Linyu Xiang">
@@ -24,7 +24,8 @@
 <meta name="twitter:title" content="研究 — 向麟予">
 <meta name="twitter:description" content="城市感知、视觉语言模型与机器测量效度的研究。">
 <meta name="twitter:image" content="https://lrryu.github.io/static/og.jpg">
-<link rel="stylesheet" href="/assets/css/style.css?v=054607f7">
+<link rel="stylesheet" href="/assets/css/style.css?v=3c79992a">
+<link rel="stylesheet" href="/assets/css/exhibition.css?v=3c79992a">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Linyu Xiang","alternateName":"向麟予","url":"https://lrryu.github.io/","email":"mailto:laxiang@connect.hku.hk","jobTitle":"Landscape architect and researcher","description":"Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Hong Kong"},"knowsAbout":["urban perception","street-view imagery","vision-language models","geospatial mechanistic interpretability","landscape architecture"],"sameAs":["https://lrryu.github.io/Seeing-and-Assuming-Named/"]}
 </script>
@@ -58,148 +59,31 @@
 </header>
 
 <main id="main" tabindex="-1">
-<section class="page-head research-head">
-  <div class="wrap">
-    <p class="eyebrow">研究</p>
-    <h1>哪一种视角，<br>测量哪一座城市？</h1>
-    <p class="page-lead">一个研究纲领，三条线索。对象始终是测量：一张街景、一次模型输出、一个指数值——都是带着假设的仪器对场所作出的断言。</p>
-  </div>
+<div class="exhibition" data-deck>
+<section class="exhibit research-overview" id="question" data-slide data-slide-title="研究概览" data-transition="fade" tabindex="-1">
+ <div class="exhibit-intro"><p class="kicker">研究</p><h1>实证与计划</h1><p>一项实证研究与一项研究计划。计划中的后续研究尚未启动。</p></div>
+ <div class="research-pair" id="strands"><a class="research-panel" href="#output" data-deck-link><p class="kicker">期刊论文 · 审稿中</p><h2>来源归因审计</h2><p>一项 VLM 土地利用读数研究：深圳 5,000 个街景点，并在其中 668 个点位上比较三类模型。</p></a><a class="research-panel" href="#programme" data-deck-link><p class="kicker">研究计划 · 尚未启动</p><h2>哪些城市读数值得信任？</h2><p>一项研究计划：大模型在现有城市记录之外增加什么，标量指标遗漏什么，以及这些差异何时影响街道决策。</p></a></div>
 </section>
-
-<nav class="section-nav" aria-label="研究页导航" data-section-nav>
-  <div class="wrap section-nav-inner">
-    <a href="#question">问题</a>
-    <a href="#strands">三条线索</a>
-    <a href="#output">代表成果</a>
-    <a href="#method">方法</a>
-  </div>
-</nav>
-
-<section class="section section--flush" id="question">
-  <div class="wrap program-grid">
-    <div>
-      <p class="label">问题</p>
-      <p class="pull program-pull">仪器是对象的一部分。</p>
-    </div>
-    <div class="prose-sm">
-      <p>城市测量正在从可以拆开检查的仪器，转向多数时候无法拆开的仪器。视觉语言模型读取街道并返回标签；渲染视图替代照片；指数把两者变成一个数字。每一步都增加了规模，也移除了一种检查“这个数字由什么构成”的方式。</p>
-      <p>该纲领用三种形式问同一个问题：模型的答案从哪里来——图像，还是地名？哪一种视角可以合法地代表哪一种构念？当一个指标进入决策，它可以承担什么？顺序是有意的：来源归因让模型可观察，视角条件化效度让测量可比较，决策级研究说明数字可以在什么范围内使用。</p>
-    </div>
-  </div>
+<section class="exhibit paper-exhibit" id="output" data-slide data-slide-title="实证研究" data-transition="rise" tabindex="-1">
+ <div id="strand-01"><p class="kicker">期刊论文 · 审稿中</p><h2>面向街景土地利用制图的视觉语言模型来源归因审计</h2><p class="paper-authors">向麟予†、唐浩然†、陈俊楠、谭胜尧、杨伊扬*<br>† 共同第一作者。* 通讯作者。</p><p>这项研究考察视觉语言模型的土地利用读数如何随深圳的街道环境变化，结合模型输出、内部状态读数与路网分析。当前方法复核将全市读数明确为答案条件化的纯文本回放信号：比较不同输入条件生成的答案所对应的回放状态，而非直接测量多模态前向计算中的视觉贡献。</p></div>
+ <aside class="paper-scope"><h3>范围与状态</h3><p>Sustainable Cities and Society 审稿中，2026</p><p class="exhibit-note">一项土地利用识别任务。深圳 5,000 点全市场由 Qwen3-VL-8B 提供，三模型比较使用其中 668 个点位。</p><p class="exhibit-note">最新方法复核截至 2026 年 11 月 18 日。修订分析尚未完整并入投稿稿；此页仅呈现定性发现与研究范围，不沿用已需修订的图表数值。</p><p class="exhibit-note">正式标题沿用投稿稿。本页按截至 2026 年 11 月 18 日的方法复核更新；修订分析尚未完整并入该稿。</p><div class="exhibit-actions"><a class="exhibit-link" href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">来信索取论文</a><a class="text-link" href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">论文项目归档</a></div><p class="exhibit-note">所链接的项目档案展示较早投稿版本，其图表与机制解释尚未纳入后续复核。</p></aside>
 </section>
-
-<section class="section" id="strands">
-  <div class="wrap">
-    <header class="section-head">
-      <h2>三条线索</h2>
-      <span class="count">01–03</span>
-    </header>
-    <div class="strand-grid">
-      <article class="strand" id="strand-01">
-        <p class="meta"><span>01</span><span>期刊论文 · 已投稿</span></p>
-        <h3>看见与假定</h3>
-        <p class="strand-formal">面向街景土地利用制图的视觉语言模型来源归因审计</p>
-        <p>逐位置审计视觉语言模型“看见”了什么、又从地名“假定”了什么——深圳 5,000 个街景点、三种开源架构、一个空间场。</p>
-      </article>
-      <article class="strand" id="strand-02">
-        <p class="meta"><span>02</span><span>博士研究纲领 · 进行中</span></p>
-        <h3>哪一种视角，测量哪一座城市</h3>
-        <p class="strand-formal">面向人工智能城市测量的视角条件化效度</p>
-        <p>研究跨视角的测量效度：街景、窗景、航拍与渲染。哪一种视角可以代表哪一种构念，条件是什么？</p>
-      </article>
-      <article class="strand" id="strand-03">
-        <p class="meta"><span>03</span><span>应用试点 · 设计中</span></p>
-        <h3>城市指数的感知测度层</h3>
-        <p class="strand-formal">把经过审计的街景感知转化为可进入指数的指标</p>
-        <p>面向深圳城市指数的应用试点：把经过审计的街景感知转化为带有来源信息的指标。</p>
-      </article>
-    </div>
-  </div>
+<section class="exhibit methods-exhibit" id="method" data-slide data-slide-title="方法" data-transition="reveal" tabindex="-1">
+ <div class="exhibit-heading"><div><p class="kicker">实证研究</p><h2>方法与证据</h2></div></div>
+ <div class="method-cards"><div class="method-card"><h3>生成配对答案</h3><p>比较有无街景影像、有无行政区文本时生成的答案。深圳全市研究包含 5,000 个点位，三模型比较使用其中 668 个点位。</p></div><div class="method-card"><h3>以纯文本回放答案</h3><p>将生成答案以纯文本回放并读取内部状态。条件差测量图像介导的答案变化，不代表多模态推断中视觉证据的直接占比。</p></div><div class="method-card"><h3>在路网上比较</h3><p>把读数与参照分歧映射到深圳路网，在行政区、答案类别与答案文本控制下比较空间模式，并检验读数用于核查抽样的价值。</p></div></div>
+<p class="exhibit-note method-version-note">正式标题沿用投稿稿。本页按截至 2026 年 11 月 18 日的方法复核更新；修订分析尚未完整并入该稿。</p> <p class="exhibit-note">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [审稿中手稿]. Sustainable Cities and Society.</p>
 </section>
-
-<section class="section selected-output" id="output">
-  <div class="wrap">
-    <p class="label">代表成果</p>
-    <div class="output-grid">
-      <div class="output-copy">
-        <p class="meta"><span>期刊论文 · 已投稿</span><span>2026 年投稿于 Sustainable Cities and Society</span></p>
-        <h2>看见与假定</h2>
-        <p class="formal">面向街景土地利用制图的视觉语言模型来源归因审计</p>
-        <p class="output-authors">向麟予†、唐浩然†、陈俊楠、谭胜尧、杨伊扬*<span>† 共同第一作者。* 通讯作者。</span></p>
-        <div class="abstract-box">
-          <p>城市土地利用清单是交通、基础设施与环境模型的共同输入，视觉语言模型正越来越多地从街景影像和带有地名的提示中生成这些清单。输出层面的精度把来源依赖概括为模型的整体属性，掩盖了观察到的街道究竟在何处把内部表征推离纯文本基线。本文提出一种内部来源归因审计：测量视觉输入使倒数第二层残差流状态偏离文本基线的程度。将读数映射到深圳 5,000 个点位后，内部来源依赖呈现空间非平稳：地名提示设定全区基线；在同一行政区、同一预测类别内部，视觉位移仍沿路网聚集。该审计把模型自带的空间先验与观察到的街景证据分开。</p>
-        </div>
-        <div class="output-links">
-          <a href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">论文项目页 ↗</a>
-          <a href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">来信索取论文</a>
-        </div>
-      </div>
-      <figure class="output-fig">
-        <img class="" src="/static/img/field-card-1000.jpg"
-  srcset="/static/img/field-card-700.webp 700w, /static/img/field-card-800.webp 800w, /static/img/field-card-1000.webp 1000w"
-  sizes="(min-width: 980px) 38vw, 92vw" width="1000" height="392"
-  alt="深圳内部来源归因场" loading="lazy" decoding="async">
-        <figcaption>深圳 5,000 个街景点的内部来源归因场。</figcaption>
-      </figure>
-    </div>
-
-    <div class="output-findings">
-      <div class="output-finding">
-        <p class="stat">+0.090</p>
-        <p class="stat-label">残差路网 Moran’s I</p>
-        <p>来源依赖具有空间结构。原始路网 Moran’s I 为 +0.632；扣除行政区均值后为 +0.584，再扣除答案类别均值后为 +0.351。两者都扣除后仍为 +0.090（z = +2.73，p = 0.006），聚集主要发生在 100–200 米路网距离内。</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">+0.140 SD</p>
-        <p class="stat-label">过境道路效应</p>
-        <p>城市形态可以预测图像在何处起作用。控制行政区与类别后，过境道路相对本地街道高出 +0.140 个标准差（95% CI +0.088 至 +0.191）。POI 强度为负（−0.026）；一旦同时纳入 POI 强度，建筑密度的效应降至零。</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">cos 0.688</p>
-        <p class="stat-label">波士顿方向迁移</p>
-        <p>方向可以迁移。在波士顿 640 点样本上独立估计的来源归因轴，与深圳轴的余弦相似度为 0.688。图像质量指标只能解释迁移读数的 0.2%，答案划分解释 40%。</p>
-      </div>
-      <div class="output-finding">
-        <p class="stat">49.0%</p>
-        <p class="stat-label">最高残差四分位的不一致率</p>
-        <p>审计可以为核查排序。在预测为居住类的区域内部，最高残差四分位与外部参照图层的不一致率为 49.0%，最低四分位为 32.1%（OR 1.99）。内部读数为人工核查提供顺序，而不是又一个精度分数。</p>
-      </div>
-    </div>
-
-    <div class="output-figures">
-      <figure class="figure">
-        <img class="" src="/static/img/fig-spatial-field-1600.jpg"
-  srcset="/static/img/fig-spatial-field-800.webp 800w, /static/img/fig-spatial-field-900.webp 900w, /static/img/fig-spatial-field-1600.webp 1600w"
-  sizes="(min-width: 980px) 44vw, 92vw" width="1600" height="1264"
-  alt="逐级条件化后的路网场。扣除行政区与类别均值后（d），仍保留 +0.090 的局部聚集。" loading="lazy" decoding="async">
-        <figcaption><span class="fig-num">图 2</span> 逐级条件化后的路网场。扣除行政区与类别均值后（d），仍保留 +0.090 的局部聚集。</figcaption>
-      </figure>
-      <figure class="figure">
-        <img class="" src="/static/img/fig-urban-form-1600.jpg"
-  srcset="/static/img/fig-urban-form-800.webp 800w, /static/img/fig-urban-form-900.webp 900w, /static/img/fig-urban-form-1600.webp 1600w"
-  sizes="(min-width: 980px) 44vw, 92vw" width="1600" height="1099"
-  alt="形态梯度：不同建筑密度区间下，过境道路与本地街道的对比。" loading="lazy" decoding="async">
-        <figcaption><span class="fig-num">图 3</span> 形态梯度：不同建筑密度区间下，过境道路与本地街道的对比。</figcaption>
-      </figure>
-    </div>
-
-    <p class="cite-line">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [投稿中手稿]. Sustainable Cities and Society.</p>
-  </div>
+<section class="exhibit proposal-exhibit" id="programme" data-slide data-slide-title="研究计划" data-transition="rise" tabindex="-1">
+ <div id="strand-02"><p class="kicker">研究计划 · 尚未启动</p><h2>哪些城市读数值得信任？</h2><p>从高维表征到可用于行动的城市指标</p></div>
+ <div class="proposal-notes"><p>一项研究计划：大模型在现有城市记录之外增加什么，标量指标遗漏什么，以及这些差异何时影响街道决策。</p><p>当前主力研究视觉语言模型在城市识别任务中的机制可解释性，以及多模态模型在建成环境研究与实践中的价值与潜力。</p><p>已有实证研究考察深圳的 VLM 土地利用读数。研究计划拟在此基础上检验城市指标的信息增量、空间诊断与决策价值。</p><p class="exhibit-note">这是一份拟开展的研究计划。后续子研究尚未启动，不列作已完成或进行中的独立项目。</p><a class="text-link" href="mailto:laxiang@connect.hku.hk?subject=Research%20proposal">联系交流研究计划</a></div>
 </section>
-
-<section class="section" id="method">
-  <div class="wrap narrow">
-    <p class="label">方法</p>
-    <p class="pull">仪器是对象的一部分。</p>
-    <p class="note">三条线索的方法沿同一方向推进：从读取模型内部状态，到检验这种读数能否跨视角成立，再到追问一个指标在决策中可以合法地承担什么。后一步依赖前一步的可审计性。</p>
-    <div class="method-links">
-      <a class="arrow-link " href="/zh/work/"><span>设计作品</span><span class="arrow" aria-hidden="true">→</span></a>
-      <a class="arrow-link " href="/zh/cv/"><span>简历</span><span class="arrow" aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
+</div>
 </main>
-
+<div class="deck-controls" aria-label="翻页控制">
+  <p class="deck-status" data-deck-status aria-live="polite" aria-atomic="true"></p>
+  <div class="deck-position"><span data-deck-count></span><span class="deck-hint">滚轮或方向键翻页</span></div>
+  <div class="deck-buttons"><button type="button" data-deck-prev>上一屏</button><button type="button" data-deck-next>下一屏</button></div>
+</div>
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-top">
@@ -225,6 +109,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=054607f7" defer></script>
+<script src="/assets/js/main.js?v=3c79992a" defer></script>
+<script src="/assets/js/deck.js?v=3c79992a" defer></script>
+<script src="/assets/js/model_embed.js?v=3c79992a" defer></script>
 </body>
 </html>

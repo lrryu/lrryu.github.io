@@ -1,0 +1,23 @@
+{
+  "source": "Ysa_treehouse_no_4.obj",
+  "source_format": "Scaniverse textured OBJ",
+  "source_bytes": 44351597,
+  "source_triangles": 367301,
+  "source_texture": [
+    8192,
+    8192
+  ],
+  "web_bytes": 3390020,
+  "web_triangles": 110178,
+  "web_vertices": 107651,
+  "web_texture": [
+    3072,
+    3072
+  ],
+  "conversion": "gltfpack 1.3.0; ratio 0.30; error limit 0.003; permissive attribute simplification; meshopt compression; JPEG quality 86",
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ],
+  "note": "A simplified visual record of the scan, not a survey-grade model. Source files are unchanged."
+}
