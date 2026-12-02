@@ -1,0 +1,113 @@
+/* Local layout review: drawing proportions determine the reading surface. */
+.room-experience { padding:36px clamp(24px,5vw,80px) 60px; }
+.room-experience .room-heading { width:100%; max-width:1400px; margin:0 auto 28px; }
+.room-experience .room-tabs { flex:none; min-height:0; width:100%; max-width:1400px; margin-inline:auto; align-items:start; }
+.room-experience .room-panels { flex:none; min-height:0; width:100%; padding:0; background:none; border:0; box-shadow:none; }
+.room-experience .room-panels > figure { display:block; height:auto; width:100%; max-width:min(1120px,var(--drawing-width,1120px)); margin:0 auto; padding:0; }
+.room-experience .room-panels > figure.paper-portrait { max-width:min(760px,var(--drawing-width,760px)); }
+.room-experience .room-panels > figure[hidden] { display:none; }
+.room-experience img { display:block; width:100%; height:auto; max-height:none; }
+.room-experience figure > a { display:block; }
+.room-experience figcaption { font-size:16px; max-width:72ch; line-height:1.7; padding-top:16px; }
+.room-experience .room-panels figure > a { border:1px solid var(--project-edge); }
+.instrument-room .room-tabs { display:grid; grid-template-columns:210px minmax(0,1fr); gap:clamp(28px,5vw,80px); }
+.instrument-room .room-tablist { display:flex; flex-direction:column; gap:12px; justify-content:start; position:sticky; top:0; }
+.instrument-room .room-tablist button { width:100%; min-height:52px; padding:14px 18px; border-radius:2px 24px 24px 2px; text-align:left; }
+.instrument-room .room-tablist button[aria-selected='true'] { box-shadow:inset 4px 0 #d3b875; }
+.registry-room .room-tablist { display:flex; flex-wrap:wrap; width:fit-content; gap:8px; }
+.registry-room .room-tablist button { padding:12px 18px; border-bottom-width:3px; }
+.registry-room .room-tablist button[aria-selected='true'] { border-bottom-width:3px; }
+.registry-room .room-panels > figure { margin-left:0; max-width:min(1200px,var(--drawing-width,1200px)); }
+.cartography-room .room-panels > figure { margin-left:0; }
+
+/* The closed crop is a preview; opening always reveals the complete image. */
+.paper-foldout { width:100%; color:var(--project-accent); }
+.paper-foldout summary { display:block; list-style:none; cursor:pointer; outline-offset:6px; }
+.paper-foldout summary::-webkit-details-marker { display:none; }
+.paper-preview { display:block; height:clamp(220px,38dvh,420px); overflow:hidden; position:relative; background:var(--project-panel); }
+.paper-foldout .paper-preview img { display:block; width:100%; height:100%; max-height:none; object-fit:cover; object-position:center 28%; }
+.paper-foldout[data-paper-key='fs-mountain'] .paper-preview img { object-position:center 23%; }
+.paper-foldout[data-paper-key='co-render'] .paper-preview img { object-position:center 48%; }
+.paper-roll .paper-preview { border-block:7px solid #80683d; border-radius:5px; box-shadow:0 12px 20px -15px #3e2d1f88; }
+.paper-roll .paper-preview::after { content:''; position:absolute; inset:0; box-shadow:inset 0 18px 18px -19px #21180f,inset 0 -18px 18px -19px #21180f; pointer-events:none; }
+.paper-fold .paper-preview { border:1px solid var(--project-edge); }
+.paper-fold .paper-preview::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,transparent 32%,#fff8 33.2%,#213d4815 33.5%,transparent 35%,transparent 65%,#fff7 66.2%,#213d4815 66.5%,transparent 68%); pointer-events:none; }
+.paper-toggle { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:14px 4px; border-bottom:1px solid var(--project-edge); font-size:16px; }
+.paper-toggle-mark { font-size:24px; line-height:1; }
+.paper-when-open,.paper-foldout[open] .paper-when-closed,.paper-foldout[open] .paper-preview { display:none; }
+.paper-foldout[open] .paper-when-open { display:inline; }
+.paper-foldout[open] .paper-toggle-mark { transform:rotate(45deg); }
+.paper-full { margin-top:16px; }
+.paper-full a { display:block; }
+.paper-full img { display:block; width:100%; height:auto; max-height:none; }
+.paper-close { display:block; margin:18px auto 0; padding:12px 24px; min-height:46px; background:transparent; color:var(--project-accent); border:1px solid var(--project-edge); border-radius:24px; font-size:16px; cursor:pointer; }
+.paper-close[hidden] { display:none; }
+.paper-foldout summary:focus-visible,.paper-close:focus-visible { outline:3px solid var(--project-accent); outline-offset:5px; }
+@media(prefers-reduced-motion:no-preference) { .paper-foldout[open] .paper-full { animation:unroll-paper .4s ease-out; transform-origin:top; } @keyframes unroll-paper { from { opacity:.25; transform:translateY(-8px); } to { opacity:1; transform:none; } } }
+
+/* Standalone plates keep a human reading width, including portrait drawings. */
+.project-exhibition .plate-exhibit { padding:36px clamp(24px,5vw,80px) 60px; }
+.project-exhibition .plate-exhibit figure { display:block; width:100%; height:auto; min-height:0; max-width:min(1200px,var(--drawing-width,1200px)); margin-inline:auto; }
+.project-exhibition .plate-exhibit figure.paper-portrait { max-width:min(760px,var(--drawing-width,760px)); }
+.project-exhibition .plate-exhibit figure > a { display:block; background:none; border:0; }
+.project-exhibition .plate-exhibit img { display:block; width:100%; height:auto; max-height:none; }
+.project-exhibition .plate-exhibit .paper-preview img { height:100%; }
+.project-exhibition .plate-exhibit figcaption { display:block; margin-top:20px; padding-top:14px; font-size:16px; max-width:76ch; }
+.project-exhibition .plate-exhibit figcaption > span { display:block; font-size:14px; margin-bottom:6px; }
+
+/* Sequence drawings are read at their own scale, with anchored chapter links. */
+.sequence-index { display:flex; flex-wrap:wrap; gap:10px 26px; max-width:1260px; width:100%; margin:0 auto 32px; }
+.sequence-index a { font-size:15px; padding:8px 0; border-bottom:1px solid var(--project-edge); }
+.drawing-sequence { display:grid; gap:64px; width:100%; max-width:1260px; margin-inline:auto; }
+.drawing-sequence figure { margin:0; width:100%; max-width:1120px; scroll-margin-top:28px; }
+.drawing-sequence figure:nth-child(even) { justify-self:end; }
+.drawing-sequence figure.paper-portrait { max-width:760px; }
+.drawing-sequence figure > a { border-top:4px solid var(--project-accent); }
+.drawing-sequence img { width:100%; height:auto; }
+.drawing-sequence figcaption { border-bottom:1px solid var(--project-edge); padding-bottom:18px; }
+.coastal-room .drawing-sequence { border-left:1px solid #456b7970; padding-left:clamp(16px,3vw,44px); }
+
+/* Keep the material stack, but let its selected sheet set the cabinet height. */
+.material-room .material-cabinet { flex:none; min-height:0; max-width:1380px; width:100%; margin-inline:auto; align-items:start; padding-bottom:28px; }
+.material-room .cabinet-sheets { height:auto; min-height:0; }
+.material-room .archive-sheet { display:block; min-height:0; }
+.material-room .archive-sheet.is-front { position:relative; inset:auto; }
+.material-room .archive-sheet img { height:auto; }
+.excavation-room .field-pair { flex:none; align-items:start; max-width:1280px; width:100%; margin:auto; min-height:0; }
+.excavation-room .field-pair figure { display:block; }
+.excavation-room .field-pair figure:nth-child(2) { margin-top:60px; }
+
+/* Feng Shui's cover is a paper folio, with a small compass motif at its edge. */
+.exhibit.room-feng-shui-toolkit { grid-template-columns:minmax(260px,.7fr) minmax(0,1.3fr); gap:clamp(28px,5vw,80px); }
+.room-feng-shui-toolkit .room-copy { max-width:480px; }
+.room-feng-shui-toolkit .room-copy h1,.room-feng-shui-toolkit .room-copy h2 { font-size:clamp(48px,6vw,88px); }
+.room-feng-shui-toolkit .compass-stage { display:block; aspect-ratio:auto; max-height:none; width:100%; max-width:1000px; margin:auto; }
+.room-feng-shui-toolkit .compass-stage figure { width:100%; padding:0; }
+.room-feng-shui-toolkit .compass-stage img { max-height:none; width:100%; height:auto; border:1px solid #a58c53; box-shadow:8px 9px 0 #ac935126; }
+.room-feng-shui-toolkit .compass-rim,.room-feng-shui-toolkit .compass-stage::before,.room-feng-shui-toolkit .compass-stage::after { display:none; }
+.room-feng-shui-toolkit .compass-stage figcaption { text-align:left; }
+.room-feng-shui-toolkit > .room-symbol { width:70px; top:20px; right:24px; opacity:.18; }
+
+@media(max-width:860px) {
+ .room-experience .room-tabs,.instrument-room .room-tabs { display:flex; flex-direction:column; gap:24px; }
+ .instrument-room .room-tablist { position:static; flex-direction:row; flex-wrap:wrap; width:100%; }
+ .instrument-room .room-tablist button { flex:1 1 135px; width:auto; border-radius:24px; font-size:14px; }
+ .room-experience .room-panels,.room-experience .room-panels > figure { min-height:0; }
+ .room-experience .room-heading h2 { font-size:34px; }
+ .room-experience .room-tablist button { font-size:14px; }
+ .paper-preview { height:260px; }
+ .material-room .material-cabinet { display:flex; }
+ .material-room .cabinet-sheets { margin-right:18px; }
+ .excavation-room .field-pair { display:grid; grid-template-columns:1fr; }
+ .excavation-room .field-pair figure:nth-child(2) { margin-top:0; }
+ .exhibit.room-feng-shui-toolkit { grid-template-columns:1fr; }
+ .room-feng-shui-toolkit .room-copy { max-width:none; }
+ .drawing-sequence { gap:42px; }
+}
+@media print {
+ .paper-foldout .paper-full { display:block!important; }
+ .paper-foldout summary,.paper-close,.sequence-index { display:none!important; }
+ .room-experience .room-tabs { display:block; }
+ .paper-foldout::details-content { content-visibility:visible; }
+ .material-room .archive-sheet { position:static!important; }
+}
