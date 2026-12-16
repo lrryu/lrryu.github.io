@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Linyu Xiang — Research &amp; landscape</title>
-<meta name="description" content="Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.">
+<title>Linyu Xiang — Landscape, urban perception and GeoAI</title>
+<meta name="description" content="I study how vision-language models represent urban space. In Shenzhen, I compare streets in the same district that a model assigns the same land use. Do its internal readings still vary systematically with geography?">
 <meta name="theme-color" content="#F3F4F5">
 <meta name="author" content="Linyu Xiang">
 <link rel="canonical" href="https://lrryu.github.io/">
@@ -15,21 +15,21 @@
 <link rel="icon" href="/static/favicon/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/static/favicon/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Linyu Xiang — urban perception and machine measurement">
-<meta property="og:description" content="Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.">
+<meta property="og:title" content="Linyu Xiang — Landscape, urban perception and GeoAI">
+<meta property="og:description" content="I study how vision-language models represent urban space. In Shenzhen, I compare streets in the same district that a model assigns the same land use. Do its internal readings still vary systematically with geography?">
 <meta property="og:url" content="https://lrryu.github.io/">
-<meta property="og:image" content="https://lrryu.github.io/static/og.jpg">
+<meta property="og:image" content="https://lrryu.github.io/static/img/vlm-s5.png">
 <meta property="og:site_name" content="Linyu Xiang">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Linyu Xiang — urban perception and machine measurement">
-<meta name="twitter:description" content="Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.">
-<meta name="twitter:image" content="https://lrryu.github.io/static/og.jpg">
-<link rel="stylesheet" href="/assets/css/style.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/exhibition.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/project_rooms.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/project_symbols.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/paper_layout.css?v=4400f0b0">
-<script type="application/ld+json">
+<meta name="twitter:title" content="Linyu Xiang — Landscape, urban perception and GeoAI">
+<meta name="twitter:description" content="I study how vision-language models represent urban space. In Shenzhen, I compare streets in the same district that a model assigns the same land use. Do its internal readings still vary systematically with geography?">
+<meta name="twitter:image" content="https://lrryu.github.io/static/img/vlm-s5.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/exhibition.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/project_rooms.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/project_symbols.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/paper_layout.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/reading.css?v=9aebb3f3"><script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"Person","name":"Linyu Xiang","alternateName":"向麟予","url":"https://lrryu.github.io/","email":"mailto:laxiang@connect.hku.hk","jobTitle":"Landscape architect and researcher","description":"Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Hong Kong"},"knowsAbout":["urban perception","street-view imagery","vision-language models","geospatial mechanistic interpretability","landscape architecture"],"sameAs":["https://lrryu.github.io/Seeing-and-Assuming-Named/"]},{"@type":"WebSite","name":"Linyu Xiang","url":"https://lrryu.github.io/","inLanguage":["en","zh-CN"]}]}
 </script>
 <noscript><style>.room-panels > figure[hidden]{display:block!important}.room-tablist,.cabinet-tabs,.pan-control{display:none!important}.archive-sheet{position:static!important;transform:none!important}.cabinet-sheets{height:auto!important}.room-panels > figure{margin-bottom:30px}</style></noscript>
@@ -64,34 +64,304 @@
 
 <main id="main" tabindex="-1">
 <div class="exhibition home-exhibition" data-deck>
-<section class="exhibit opening" id="intro" data-slide data-slide-title="Introduction" data-transition="fade" tabindex="-1">
-  <div class="opening-type">
-    <p class="kicker">Landscape · Urban perception · GeoAI</p>
-    <h1 class="exhibit-name">Linyu<br>Xiang</h1>
-    <p class="name-translation">向麟予</p>
-    <p class="opening-bio">Primary research focuses on the mechanistic interpretability of vision-language models on urban recognition tasks, and on the value and potential of multimodal models in built-environment research and practice.</p>
-    <nav class="opening-links" aria-label="Explore"><a href="#research" data-deck-link>Research</a><a href="#work" data-deck-link>Work</a><a href="#cv" data-deck-link>CV &amp; contact</a></nav>
+<section class="exhibit frontispiece" id="intro" data-slide data-slide-title="Introduction" data-transition="fade" tabindex="-1">
+  <header class="signature">
+    <div class="identity">
+      <h1>Linyu Xiang<span aria-hidden="true">向</span></h1>
+      <p class="other-name" lang="zh-CN">向麟予</p>
+    </div>
+    <div class="intro-copy">
+      <p class="scene-prose">I study how vision-language models represent urban space. In Shenzhen, I compare streets in the same district that a model assigns the same land use. Do its internal readings still vary systematically with geography?</p>
+      <nav class="reading-links" aria-label="Explore">
+        <a href="#research" data-deck-link>Study</a>
+        <a href="/about/#approach">Notes</a>
+        <a href="/research/#programme">Proposal</a>
+        <a href="#work" data-deck-link>Work</a>
+        <a href="#cv" data-deck-link>CV</a>
+      </nav>
+    </div>
+  </header>
+  <div class="opening-plates">
+    <a class="opening-plate compass-plate" href="/static/compass/" target="_blank" rel="noopener">
+      <div class="object-view"><img src="/static/img/luopan-face.svg" width="728" height="728" alt="Feng shui compass" fetchpriority="high"></div>
+      <h2>Feng shui compass <span aria-hidden="true">↗</span></h2>
+      <p>Follow one bearing across the rings to see how a direction corresponds to a season.</p>
+    </a>
+    <a class="opening-plate hooke-plate" data-reader="cork-detail" href="/static/img/hooke-plate-xi.webp">
+      <div class="object-view"><div class="cork-sample">
+        <img src="/static/img/hooke-specimen.svg" width="640" height="720" alt="A drawing of a cork stopper linked to a magnified view of the pores in Hooke’s engraving." fetchpriority="high">
+        <span class="lens" aria-hidden="true"></span>
+      </div></div>
+      <h2>Cork under the microscope <span aria-hidden="true">＋</span></h2>
+      <p>A field of pores fills the lens. The full engraving shows which part I chose to magnify.</p>
+    </a>
+    <a class="opening-plate model-plate" data-reader="layer-detail" href="/static/img/vlm-s5.png">
+      <div class="object-view"><img src="/static/img/vlm-s5.png" width="2151" height="1032" alt="Eighteen heatmaps showing relative support for twelve land-use labels across layers in three models." fetchpriority="high"></div>
+      <h2>Land-use predictions and entropy <span aria-hidden="true">＋</span></h2>
+      <p>Three models, six image conditions. Compare how strongly each layer favours particular land uses and how widely support is spread.</p>
+    </a>
   </div>
-  <figure class="opening-object"><img class="" src="/static/img/fs-circles-1800.jpg"
-  srcset="/static/img/fs-circles-800.webp 800w, /static/img/fs-circles-900.webp 900w, /static/img/fs-circles-1800.webp 1800w"
-  sizes="(min-width: 900px) 58vw, 90vw" width="1800" height="1341"
-  alt="Feng Shui Toolkit — Luo Pan" loading="eager" decoding="async" fetchpriority="high"><figcaption>Feng Shui Toolkit <span>2024</span></figcaption></figure>
-  <span class="opening-seal" aria-hidden="true">向</span>
 </section>
-<section class="exhibit research-overview" id="research" data-slide data-slide-title="Research" data-transition="rise" tabindex="-1">
-  <div class="exhibit-intro"><p class="kicker">Research</p><h2>Study &amp; proposal</h2><p>One empirical study and one doctoral research proposal.</p></div>
-  <div class="research-pair"><a class="research-panel" href="/research/#output"><p class="kicker">Journal manuscript · Under review</p><h3>Source-attribution audit</h3><p>A study of VLM land-use readings across 5,000 Shenzhen street-view points, with a 668-point comparison across three model families.</p><span class="text-link">Read study</span></a><a class="research-panel" href="/research/#programme"><p class="kicker">Research proposal · Not started</p><h3>Which Urban Readings Can Be Trusted?</h3><p>A proposed programme on what large models add to urban records, what scalar indicators omit, and when those differences affect street-level decisions.</p><span class="text-link">Read proposal</span></a></div>
+
+<section class="exhibit reading-scene answer-study" id="research" data-slide data-slide-title="Street-view study" data-transition="rise" tabindex="-1">
+  <header class="cases-heading">
+    <div>
+      <p class="folio-label">Shenzhen street views <span>Qwen3-VL-8B</span></p>
+      <h2>What are the plots on either side of the road used for?</h2>
+    </div>
+    <fieldset class="reading-switch">
+  <legend>Compare places</legend>
+  <label><input type="radio" name="pair" value="baoan" checked><span>Bao’an · 202</span></label>
+  <label><input type="radio" name="pair" value="futian" ><span>Futian · 505</span></label>
+</fieldset>
+
+  </header>
+  <div class="paired-sites" data-view="baoan">
+    <div class="photo-records">
+      <figure class="panorama">
+  <a href="/static/img/svi-102289.jpg" data-reader="panorama-detail" aria-label="Enlarge panorama 102289">
+    <img src="/static/img/svi-102289.jpg" width="3200" height="800" alt="A yellow restaurant sign and a blue Haier sign on a narrow street corner." loading="lazy">
+  </a>
+  <figcaption><span>102289　202 · Commercial service</span><span>Adjusted reading +0.086</span></figcaption>
+</figure>
+
+      <figure class="panorama">
+  <a href="/static/img/svi-102588.jpg" data-reader="panorama-detail" aria-label="Enlarge panorama 102588">
+    <img src="/static/img/svi-102588.jpg" width="3200" height="800" alt="A long wall with graffiti and roadside trees faces shops and tall residential buildings." loading="lazy">
+  </a>
+  <figcaption><span>102588　202 · Commercial service</span><span>Adjusted reading −0.359</span></figcaption>
+</figure>
+
+    </div>
+    <div class="case-text">
+      <p class="case-note">Both prompts give the district and ask for visual evidence. Only one includes a photograph.</p>
+      <div class="response"><span>District only · both streets　202</span>
+        <blockquote lang="en">“Buildings with <mark>storefronts and signage</mark> along the road”</blockquote>
+      </div>
+      <div class="response"><span>District and photo　202 / 202</span>
+        <blockquote lang="en"><small>102289</small> “<mark>新美味菜馆</mark> (yellow sign)”</blockquote>
+        <blockquote lang="en"><small>102588</small> “Right side: storefronts with signs like <mark>'7-Eleven'</mark>”<br>“Left side: low, plain concrete <mark>wall with graffiti</mark>”</blockquote>
+      </div>
+      <p class="case-reading">With only “Bao’an District” as a location cue, the model gives the same generic description twice. It matches both photo-based predictions. Only the photographs bring out the contrast between a corner restaurant and a street with shops on one side and a wall on the other.</p>
+      <p class="case-note">The two numbers measure how replay states differ with and without a photo, adjusted for district and predicted class. The geographic test uses neighbouring sites across the city.</p>
+    </div>
+  </div>
+  <div class="paired-sites" data-view="futian">
+    <div class="photo-records">
+      <figure class="panorama">
+  <a href="/static/img/svi-109486.jpg" data-reader="panorama-detail" aria-label="Enlarge panorama 109486">
+    <img src="/static/img/svi-109486.jpg" width="3200" height="800" alt="Tree canopy, a white wall, lawns and an elevated road in Futian." loading="lazy">
+  </a>
+  <figcaption><span>109486　505 · Park and greenspace</span><span>With photo</span></figcaption>
+</figure>
+
+      <figure class="rank-profile">
+        <figcaption>Leading label a quarter of the way through the answer <span>q1 · L0–36</span></figcaption>
+        <div class="rank-line"><span>Without image</span>
+          <div aria-hidden="true"><i data-class="501" title="L0 · 501"></i><i data-class="403" title="L1 · 403"></i><i data-class="403" title="L2 · 403"></i><i data-class="504" title="L3 · 504"></i><i data-class="403" title="L4 · 403"></i><i data-class="403" title="L5 · 403"></i><i data-class="101" title="L6 · 101"></i><i data-class="101" title="L7 · 101"></i><i data-class="101" title="L8 · 101"></i><i data-class="101" title="L9 · 101"></i><i data-class="101" title="L10 · 101"></i><i data-class="101" title="L11 · 101"></i><i data-class="201" title="L12 · 201"></i><i data-class="101" title="L13 · 101"></i><i data-class="101" title="L14 · 101"></i><i data-class="201" title="L15 · 201"></i><i data-class="201" title="L16 · 201"></i><i data-class="201" title="L17 · 201"></i><i data-class="202" title="L18 · 202"></i><i data-class="202" title="L19 · 202"></i><i data-class="202" title="L20 · 202"></i><i data-class="202" title="L21 · 202"></i><i data-class="202" title="L22 · 202"></i><i data-class="403" title="L23 · 403"></i><i data-class="202" title="L24 · 202"></i><i data-class="202" title="L25 · 202"></i><i data-class="202" title="L26 · 202"></i><i data-class="202" title="L27 · 202"></i><i data-class="202" title="L28 · 202"></i><i data-class="202" title="L29 · 202"></i><i data-class="202" title="L30 · 202"></i><i data-class="202" title="L31 · 202"></i><i data-class="202" title="L32 · 202"></i><i data-class="201" title="L33 · 201"></i><i data-class="201" title="L34 · 201"></i><i data-class="201" title="L35 · 201"></i><i data-class="201" title="L36 · 201"></i></div>
+          <b>201</b>
+        </div>
+        <div class="rank-line"><span>With image</span>
+          <div aria-hidden="true"><i data-class="503" title="L0 · 503"></i><i data-class="503" title="L1 · 503"></i><i data-class="202" title="L2 · 202"></i><i data-class="202" title="L3 · 202"></i><i data-class="202" title="L4 · 202"></i><i data-class="202" title="L5 · 202"></i><i data-class="301" title="L6 · 301"></i><i data-class="202" title="L7 · 202"></i><i data-class="202" title="L8 · 202"></i><i data-class="Other" title="L9 · Other"></i><i data-class="Other" title="L10 · Other"></i><i data-class="Other" title="L11 · Other"></i><i data-class="Other" title="L12 · Other"></i><i data-class="402" title="L13 · 402"></i><i data-class="Other" title="L14 · Other"></i><i data-class="402" title="L15 · 402"></i><i data-class="402" title="L16 · 402"></i><i data-class="402" title="L17 · 402"></i><i data-class="402" title="L18 · 402"></i><i data-class="402" title="L19 · 402"></i><i data-class="402" title="L20 · 402"></i><i data-class="402" title="L21 · 402"></i><i data-class="402" title="L22 · 402"></i><i data-class="505" title="L23 · 505"></i><i data-class="505" title="L24 · 505"></i><i data-class="505" title="L25 · 505"></i><i data-class="505" title="L26 · 505"></i><i data-class="505" title="L27 · 505"></i><i data-class="505" title="L28 · 505"></i><i data-class="505" title="L29 · 505"></i><i data-class="505" title="L30 · 505"></i><i data-class="505" title="L31 · 505"></i><i data-class="505" title="L32 · 505"></i><i data-class="505" title="L33 · 505"></i><i data-class="505" title="L34 · 505"></i><i data-class="505" title="L35 · 505"></i><i data-class="505" title="L36 · 505"></i></div>
+          <b>505</b>
+        </div>
+        <p class="rank-key">201 Office · 505 Park · grey for other labels</p>
+        <p class="case-note">Without the photo, the leading label changes 11 times across layers. With it, the lead changes 8 times and stays with parks and greenspace from layer 23 to 36.</p>
+      </figure>
+    </div>
+    <div class="case-text">
+      <p class="case-note">Both prompts give the district and ask for visual evidence. Only one includes a photograph.</p>
+      <div class="response"><span>District only　201 · Business and office</span>
+        <blockquote lang="en">“<mark>glass-fronted high-rise buildings</mark> with corporate signage”</blockquote>
+        <blockquote lang="en">“<mark>no visible</mark> sports facilities or green space”</blockquote>
+      </div>
+      <div class="response"><span>District and photo　505 · Park and greenspace</span>
+        <blockquote lang="en">“Extensive green trees and grassy areas on both sides of the road”</blockquote>
+      </div>
+      <p class="case-reading">Given just the district name, the model describes glass office towers with company signs and says it sees no green space. It writes like an eyewitness even without a photograph. With the panorama it cites the trees and grass and selects 505.</p>
+      <p class="case-note">At this site, similarity between the label and the quarter point in the final layer rises from 0.021 to 0.189. <a data-reader="layer-detail" data-metrics href="/static/img/vlm-s5.png">668-site comparison ＋</a></p>
+    </div>
+  </div>
+  <footer class="cases-footer">
+    <span>Baidu street imagery · model excerpts</span>
+    <a href="/research/">Geographic test · 716 pairs ↗</a>
+    <a href="/research/#output">Paper ↗</a>
+  </footer>
 </section>
-<section class="exhibit feature-exhibit" id="feng-shui" data-slide data-slide-title="Feng Shui Toolkit" data-transition="reveal" tabindex="-1">
- <div class="feature-copy"><p class="kicker">Landscape / 2024</p><h2>Feng Shui<br>Toolkit</h2><p>Bridging Feng Shui knowledge and landscape ecology</p><a class="exhibit-link" href="/work/feng-shui-toolkit/">Enter project</a></div>
- <figure class="feature-media"><img class="" src="/static/img/fs-review-3-1440.jpg"
-  srcset="/static/img/fs-review-3-720.webp 720w, /static/img/fs-review-3-1440.webp 1440w"
-  sizes="(min-width: 900px) 65vw, 92vw" width="1440" height="960"
-  alt="Presenting Feng Shui Toolkit" loading="lazy" decoding="async"></figure>
+
+<section class="exhibit reading-scene street-study" id="priority" data-slide data-slide-title="Walkability" data-transition="reveal" tabindex="-1">
+  <div class="scene-script">
+    <p class="folio-label">Research proposal <span>Not started</span></p>
+    <h2>Measuring walkability</h2>
+    <p class="scene-prose">I plan to compare model assessments of walkability with observations along a route. These two hypothetical streets show how the choice of what to record could affect which pavement gets inspected first.</p>
+    <fieldset class="reading-switch">
+  <legend>Priority criterion</legend>
+  <label><input type="radio" name="criterion" value="width" checked><span>Pavement width</span></label>
+  <label><input type="radio" name="criterion" value="gap" ><span>Route continuity</span></label>
+</fieldset>
+
+    <div class="reading-annotation" aria-live="polite" aria-atomic="true">
+      <p data-view="width">A survey that records only width gives Willow Street priority. Someone who walked as far as the fence on Stonebridge Street would have nowhere to record the obstruction.</p><p data-view="gap">Recording where a route breaks gives Stonebridge Street priority. A field observation can change the criterion itself, as well as the score a street receives.</p>
+    </div>
+    <nav class="reading-links">
+      <a href="/research/#programme">Proposal</a>
+      <a href="/about/#approach">Research note</a>
+    </nav>
+  </div>
+<figure class="street-plans">
+  <div class="street-plan plan-width">
+    <div class="plan-key">
+      <div><b>Willow Street</b><span>Narrow, continuous</span></div>
+      <strong data-view="width">Inspect first</strong>
+    </div>
+    <svg viewBox="0 0 600 124" aria-hidden="true">
+      <defs>
+        <pattern id="paving-width" patternUnits="userSpaceOnUse" width="12" height="12">
+          <path d="M0 0V12H12" stroke="currentColor" stroke-width=".7" fill="none" opacity=".55"/>
+        </pattern>
+        <pattern id="brick-width" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(36)">
+          <path d="M0 0V6" stroke="currentColor" opacity=".6"/>
+        </pattern>
+      </defs>
+      <g stroke="currentColor" stroke-width="1" fill="url(#brick-width)">
+        <path d="M0 0h76v23H0m82-23h56v23H82zM156 0h124v16h-42v7h-82zM294 0h64v23h-64zM362 0h78v23h-78zM464 0h104v23H464zM572 0h28m0 23h-28V0"/>
+        <path d="M0 29H600 M0 32H600 M0 120H600" fill="none"/>
+        <path d="M0 32H600V59H0Z" fill="url(#paving-width)"/>
+        <path d="M0 63H600 M0 108H600" fill="none" stroke-dasharray="24 12"/>
+        <g transform="translate(72 61) rotate(72)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(191 61) rotate(191)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(282 61) rotate(282)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(392 61) rotate(392)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(517 61) rotate(517)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+      </g>
+      <g stroke="var(--trace)" stroke-width="2.5" fill="none">
+        <path class="walk" pathLength="1" d="M15 43H585"/>
+        <circle cx="15" cy="43" r="4" fill="var(--trace)"/>
+<path d="M576 37L586 43L576 49"/>      </g>
+    </svg>
+  </div>
+  <div class="street-plan plan-gap">
+    <div class="plan-key">
+      <div><b>Stonebridge Street</b><span>Wide, interrupted by a fence</span></div>
+      <strong data-view="gap">Inspect first</strong>
+    </div>
+    <svg viewBox="0 0 600 124" aria-hidden="true">
+      <defs>
+        <pattern id="paving-gap" patternUnits="userSpaceOnUse" width="12" height="12">
+          <path d="M0 0V12H12" stroke="currentColor" stroke-width=".7" fill="none" opacity=".55"/>
+        </pattern>
+        <pattern id="brick-gap" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(36)">
+          <path d="M0 0V6" stroke="currentColor" opacity=".6"/>
+        </pattern>
+      </defs>
+      <g stroke="currentColor" stroke-width="1" fill="url(#brick-gap)">
+        <path d="M0 0h76v23H0m82-23h56v23H82zM156 0h124v16h-42v7h-82zM294 0h64v23h-64zM362 0h78v23h-78zM464 0h104v23H464zM572 0h28m0 23h-28V0"/>
+        <path d="M0 29H600 M0 32H600 M0 120H600" fill="none"/>
+        <path d="M0 32H600V85H0Z" fill="url(#paving-gap)"/>
+        <path d="M0 89H600 M0 108H600" fill="none" stroke-dasharray="24 12"/>
+        <g transform="translate(38 87) rotate(38)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(131 87) rotate(131)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(242 87) rotate(242)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(451 87) rotate(451)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+        <g transform="translate(556 87) rotate(556)" fill="#f6f4e9">
+          <path d="M-14-4Q-18-9-9-12 Q-7-17 2-14 Q9-18 12-7 Q18-3 14 4 Q14 11 4 12 Q1 17-6 12 Q-16 12-13 4Q-19 1-14-4Z"/>
+          <circle r="10" fill="none" stroke-dasharray="1 2"/><circle r="1.6" fill="currentColor"/>
+          <path d="M0 0L7-7M0 0L-2-11 M0 0L-9 3M0 0L5 8" stroke-width=".6"/>
+        </g>
+      </g>
+      <g stroke="var(--trace)" stroke-width="2.5" fill="none">
+        <path class="walk" pathLength="1" d="M15 54H341"/>
+        <circle cx="15" cy="54" r="4" fill="var(--trace)"/>
+        <path d="M351 30V86M356 30V86M348 30H359 M348 86H359 M348 58H359" stroke="#a03e25"/>
+        <path d="M365 54H585" stroke-width="1.8" stroke-dasharray="4 6" opacity=".45"/>
+      </g>
+    </svg>
+  </div>
+  <figcaption>Hypothetical streets · schematic plans</figcaption>
+</figure></section>
+
+<section class="exhibit reading-scene scroll-study" id="feng-shui" data-slide data-slide-title="Mountain forms" data-transition="reveal" tabindex="-1">
+  <div class="scene-script">
+    <p class="folio-label"><svg class="project-symbol symbol-feng-shui-toolkit button-symbol" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">  <circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="18"/>
+  <path d="M32 7v6m0 38v6M7 32h6m38 0h6M14.3 14.3l4.2 4.2m27 27 4.2 4.2M14.3 49.7l4.2-4.2m27-27 4.2-4.2M32 19l6 13-6 13-6-13Z"/>
+  <path d="M32 24v8h6"/></svg> Feng Shui Toolkit <span>2024</span></p>
+    <h2>Drawing mountain forms</h2>
+    <p class="scene-prose">For my landscape architecture thesis I drew nine mountain forms from feng shui. Here, the same peak, Tanlang, appears in a landscape painting, a section and a diagram of habitat connections.</p>
+    <fieldset class="reading-switch">
+  <legend>Read the scroll</legend>
+  <label><input type="radio" name="plate" value="form" checked><span>Silhouette</span></label>
+  <label><input type="radio" name="plate" value="section" ><span>Section</span></label>
+  <label><input type="radio" name="plate" value="edge" ><span>Connections</span></label>
+</fieldset>
+
+    <div class="reading-annotation" aria-live="polite" aria-atomic="true">
+<p data-view="form">Trace the peak with your eye. Where does the ridge narrow? Where does it break? Those differences let a reader distinguish one form from the other eight.</p><p data-view="section">A bend in an ink line could describe a change in height or a turn away from us. Drawing a plan and a section makes me choose between the two.</p><p data-view="edge">On a map of habitat patches, I can ask what the ridge connects. The drawing lets me compare two ways of reading a mountain. Whether a species can cross it takes evidence from the site.</p>    </div>
+    <nav class="reading-links">
+      <a href="/work/feng-shui-toolkit/#nine-stars">Open all nine scrolls</a>
+      <a href="/work/feng-shui-toolkit/">Thesis</a>
+    </nav>
+  </div>
+  <figure class="plate-reader">
+    <div class="plate-window"><img class="" src="/static/img/fs-star-01-dubhe-2400.jpg"
+  srcset="/static/img/fs-star-01-dubhe-192.webp 192w, /static/img/fs-star-01-dubhe-720.webp 720w, /static/img/fs-star-01-dubhe-1600.webp 1600w, /static/img/fs-star-01-dubhe-2400.webp 2400w"
+  sizes="(min-width: 861px) 53vw, 90vw" width="2400" height="4871"
+  alt="Tanlang, from ink landscape through plan and section to a matrix of ecological relationships." loading="lazy" decoding="async"></div>
+    <figcaption><span>Tanlang · α UMa</span><span>Nine Stars　01 / 09</span></figcaption>
+  </figure>
 </section>
-<section class="exhibit tree-exhibit" id="treehouse" data-slide data-slide-title="Treehouse" data-transition="fade" tabindex="-1">
- <figure class="tree-poster"><img src="/static/treehouse/poster.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Treehouse photogrammetric survey"></figure>
- <div class="tree-copy"><p class="kicker">Yung Shue Au / 2025</p><h2>Treehouse</h2><p>Roots grown since the 1970s, uncovered in 2025</p><a class="exhibit-link" href="/work/treehouse/#model">Explore the 3D scan</a><a class="text-link" href="/work/treehouse/">Project record</a></div>
+
+<section class="exhibit reading-scene field-study" id="treehouse" data-slide data-slide-title="Treehouse" data-transition="fade" tabindex="-1">
+  <div class="scene-script">
+    <p class="folio-label"><svg class="project-symbol symbol-treehouse button-symbol" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">  <path d="M12 51c5-10 3-23 9-33 5-9 17-9 22 0 6 10 4 23 9 33M21 51c3-10 1-21 5-29 3-6 9-6 12 0 4 8 2 19 5 29M12 46l-6 9m9-17-7 6M21 45l5 10M49 39l7 6m-7 2 9 8M43 45l-5 10M18 24l-7 5m35-7 7 6M32 11V6M8 58h48"/></svg> Yung Shue Au <span>2025—2026</span></p>
+    <h2>Treehouse clearance</h2>
+    <p class="scene-prose">At Yung Shue Au, a banyan has grown through the ruins of a village house. Several teams of volunteers cleared fallen tiles and masonry, looked for objects that tell the village’s history and sorted materials for reuse.</p>
+    <p class="field-credit">I helped organise the clearance for HKU’s Division of Landscape Architecture and joined as a volunteer. My thanks to every team that worked here.</p>
+    <nav class="reading-links">
+      <a href="/work/treehouse/#volunteers">Volunteers</a>
+      <a href="/work/treehouse/#model">3D survey</a>
+      <a href="/work/treehouse/">Project</a>
+    </nav>
+  </div>
+  <figure class="field-window"><img class="" src="/static/img/th-field-photo-1600.jpg"
+  srcset="/static/img/th-field-photo-720.webp 720w, /static/img/th-field-photo-1600.webp 1600w"
+  sizes="(min-width: 861px) 57vw, 100vw" width="1600" height="1200"
+  alt="Volunteers under the roots at Yung Shue Au" loading="lazy" decoding="async"></figure>
 </section>
 <section class="exhibit catalogue-exhibit" id="work" data-slide data-slide-title="Work index" data-transition="rise" tabindex="-1">
  <header class="exhibit-heading"><div><p class="kicker">2021—2025</p><h2>Selected work</h2></div><a class="text-link" href="/work/">Project gallery</a></header>
@@ -134,7 +404,61 @@
  <div class="exhibit-cv-records"><h3>Education</h3><div class="record"><span>2022 – 2024</span><strong>The University of Hong Kong</strong><p>Master of Landscape Architecture</p></div><div class="record"><span>2017 – 2022</span><strong>Chongqing University</strong><p>B.Eng. in Landscape Architecture</p></div><h3>Research &amp; teaching</h3><div class="record"><span>2024–2025; 2026</span><strong>Research Assistant, UEHH Lab</strong><p>Department of Architecture, The University of Hong Kong</p></div><div class="record"><span>2025 – 2026</span><strong>Teaching Assistant, Landscape Studio</strong><p>Division of Landscape Architecture, HKU</p></div></div>
 </section>
 </div>
-</main>
+<dialog id="cork-detail" class="plate-detail" aria-labelledby="cork-title">
+    <div class="reader-head">
+    <h2 id="cork-title">Cork under the microscope</h2>
+    <form method="dialog"><button type="submit" aria-label="Close" autofocus>×</button></form>
+  </div>
+
+  <div class="hooke-reader">
+    <a class="full-plate" href="/static/img/hooke-plate-xi.webp" target="_blank" rel="noopener"><img src="/static/img/hooke-plate-xi.webp" width="1200" height="1669" alt="Cork and plant shoots in Hooke’s Plate XI" loading="lazy"></a>
+    <div>
+      <div class="cork-sample"><img src="/static/img/hooke-specimen.svg" alt="A drawing of a cork stopper linked to a magnified view of the pores in Hooke’s engraving." width="640" height="720"><span class="lens"></span></div>
+      <p>The stopper is a sketch. The pores in the lens come from Robert Hooke’s engraving of thinly sliced cork. Another observer could cut a fresh slice and check the drawing. When a model describes a shopfront, I want to give the reader the same chance to check its words against the photograph.</p>
+      <p><a href="https://digital.sciencehistory.org/works/fx719n66r" target="_blank" rel="noopener">R. Hooke · <i>Micrographia</i> · XI · 1665 ↗</a></p>
+      <a href="#research" data-deck-link>Compare street photographs →</a>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="layer-detail" class="plate-detail" aria-labelledby="layer-title">
+    <div class="reader-head">
+    <h2 id="layer-title">Land-use predictions and entropy</h2>
+    <form method="dialog"><button type="submit" aria-label="Close" autofocus>×</button></form>
+  </div>
+
+  <div class="layers-reader">
+    <p>At 668 sites in Shenzhen, the same land-use question was posed with no image, three levels of blur, a clear image or a greyscale image. The panels show readings taken a quarter of the way through each answer during text replay (q1).</p>
+      <figure>
+        <figcaption><h3>Relative support for the twelve labels</h3><span>In each panel, layers run from bottom to top and categories from left to right. Brighter colours indicate greater mean support for a label’s first token relative to the other candidates.</span></figcaption>
+        <a href="/static/img/vlm-s5.png" target="_blank" rel="noopener"><img src="/static/img/vlm-s5.png" alt="Eighteen heatmaps showing relative support for twelve land-use labels across layers in three models." width="2151" height="1032" loading="lazy"></a>
+      </figure>
+      <figure>
+        <figcaption><h3>Entropy and decision margin</h3><span>The top row shows entropy. Higher values mean support is spread more evenly over the candidates. The bottom row shows the gap between the two leading candidates. Neither measure tells us whether a land-use prediction is correct.</span></figcaption>
+        <a href="/static/img/vlm-s6.png" target="_blank" rel="noopener"><img src="/static/img/vlm-s6.png" alt="Entropy and the gap between the two leading land-use categories at each relative depth for three models." width="2095" height="1021" loading="lazy"></a>
+      </figure>
+    <h3 id="consistency">Two measures of consistency · Qwen3-VL-8B</h3>
+    <table>
+      <thead><tr><th>668 sites</th><th>Without image</th><th>With image</th></tr></thead>
+      <tbody>
+        <tr><th>Adjacent layers with the same leading label at q1</th><td>63.8%</td><td>68.3%</td></tr>
+        <tr><th>Mean cosine similarity between two positions in the final layer</th><td>0.041</td><td>0.251</td></tr>
+      </tbody>
+    </table>
+    <p>The first measure compares 36 consecutive layer pairs at one position. The second compares the label position with q1 within the final layer. The larger difference concerns positions within an answer. Both depend on the generated wording.</p>
+    <a href="#research" data-deck-link>Compare street photographs →</a>
+  </div>
+</dialog>
+
+<dialog id="panorama-detail" class="plate-detail" aria-labelledby="panorama-title">
+    <div class="reader-head">
+    <h2 id="panorama-title">Street panorama</h2>
+    <form method="dialog"><button type="submit" aria-label="Close" autofocus>×</button></form>
+  </div>
+
+  <div class="pan-view" tabindex="0"><img src="/static/img/svi-102289.jpg" loading="lazy" width="3200" height="800" alt="A yellow restaurant sign and a blue Haier sign on a narrow street corner."></div>
+  <button type="button" class="pan-zoom">Actual size / fit</button>
+</dialog></main>
 <div class="deck-controls" aria-label="Presentation controls">
   <p class="deck-status" data-deck-status aria-live="polite" aria-atomic="true"></p>
   <div class="deck-position"><span data-deck-count></span><span class="deck-hint">Scroll or use arrow keys</span></div>
@@ -165,10 +489,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=4400f0b0" defer></script>
-<script src="/assets/js/deck.js?v=4400f0b0" defer></script>
-<script src="/assets/js/model_embed.js?v=4400f0b0" defer></script>
-<script src="/assets/js/project_rooms.js?v=4400f0b0" defer></script>
-<script src="/assets/js/paper_folds.js?v=4400f0b0" defer></script>
+<script src="/assets/js/main.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/deck.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/reading.js?v=9aebb3f3" defer></script><script src="/assets/js/model_embed.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/project_rooms.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/paper_folds.js?v=9aebb3f3" defer></script>
 </body>
 </html>

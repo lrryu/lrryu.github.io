@@ -1,9 +1,9 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>研究 — Linyu Xiang</title>
+<title>研究 — 向麟予</title>
 <meta name="description" content="城市感知、视觉语言模型与机器测量效度的研究。">
 <meta name="theme-color" content="#F3F4F5">
 <meta name="author" content="Linyu Xiang">
@@ -18,18 +18,18 @@
 <meta property="og:title" content="研究 — 向麟予">
 <meta property="og:description" content="城市感知、视觉语言模型与机器测量效度的研究。">
 <meta property="og:url" content="https://lrryu.github.io/zh/research/">
-<meta property="og:image" content="https://lrryu.github.io/static/og.jpg">
+<meta property="og:image" content="https://lrryu.github.io/static/img/vlm-s5.png">
 <meta property="og:site_name" content="Linyu Xiang">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="研究 — 向麟予">
 <meta name="twitter:description" content="城市感知、视觉语言模型与机器测量效度的研究。">
-<meta name="twitter:image" content="https://lrryu.github.io/static/og.jpg">
-<link rel="stylesheet" href="/assets/css/style.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/exhibition.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/project_rooms.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/project_symbols.css?v=4400f0b0">
-<link rel="stylesheet" href="/assets/css/paper_layout.css?v=4400f0b0">
-<script type="application/ld+json">
+<meta name="twitter:image" content="https://lrryu.github.io/static/img/vlm-s5.png">
+<link rel="stylesheet" href="/assets/css/style.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/exhibition.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/project_rooms.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/project_symbols.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/paper_layout.css?v=9aebb3f3">
+<link rel="stylesheet" href="/assets/css/research_notes.css?v=9aebb3f3"><script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Linyu Xiang","alternateName":"向麟予","url":"https://lrryu.github.io/","email":"mailto:laxiang@connect.hku.hk","jobTitle":"Landscape architect and researcher","description":"Linyu Xiang is a landscape architect and researcher working on urban perception, street-view imagery, and the validity of vision-language-model measurement.","affiliation":{"@type":"CollegeOrUniversity","name":"The University of Hong Kong"},"knowsAbout":["urban perception","street-view imagery","vision-language models","geospatial mechanistic interpretability","landscape architecture"],"sameAs":["https://lrryu.github.io/Seeing-and-Assuming-Named/"]}
 </script>
 <noscript><style>.room-panels > figure[hidden]{display:block!important}.room-tablist,.cabinet-tabs,.pan-control{display:none!important}.archive-sheet{position:static!important;transform:none!important}.cabinet-sheets{height:auto!important}.room-panels > figure{margin-bottom:30px}</style></noscript>
@@ -63,24 +63,117 @@
 </header>
 
 <main id="main" tabindex="-1">
-<div class="exhibition" data-deck>
-<section class="exhibit research-overview" id="question" data-slide data-slide-title="研究概览" data-transition="fade" tabindex="-1">
- <div class="exhibit-intro"><p class="kicker">研究</p><h1>实证与计划</h1><p>一项实证研究与一项研究计划。计划中的后续研究尚未启动。</p></div>
- <div class="research-pair" id="strands"><a class="research-panel" href="#output" data-deck-link><p class="kicker">期刊论文 · 审稿中</p><h2>来源归因审计</h2><p>一项 VLM 土地利用读数研究：深圳 5,000 个街景点，并在其中 668 个点位上比较三类模型。</p></a><a class="research-panel" href="#programme" data-deck-link><p class="kicker">研究计划 · 尚未启动</p><h2>哪些城市读数值得信任？</h2><p>一项研究计划：大模型在现有城市记录之外增加什么，标量指标遗漏什么，以及这些差异何时影响街道决策。</p></a></div>
-</section>
-<section class="exhibit paper-exhibit" id="output" data-slide data-slide-title="实证研究" data-transition="rise" tabindex="-1">
- <div id="strand-01"><p class="kicker">期刊论文 · 审稿中</p><h2>面向街景土地利用制图的视觉语言模型来源归因审计</h2><p class="paper-authors">向麟予†、唐浩然†、陈俊楠、谭胜尧、杨伊扬*<br>† 共同第一作者。* 通讯作者。</p><p>这项研究考察视觉语言模型的土地利用读数如何随深圳的街道环境变化，结合模型输出、内部状态读数与路网分析。当前方法复核将全市读数明确为答案条件化的纯文本回放信号：比较不同输入条件生成的答案所对应的回放状态，而非直接测量多模态前向计算中的视觉贡献。</p></div>
- <aside class="paper-scope"><h3>范围与状态</h3><p>Sustainable Cities and Society 审稿中，2026</p><p class="exhibit-note">一项土地利用识别任务。深圳 5,000 点全市场由 Qwen3-VL-8B 提供，三模型比较使用其中 668 个点位。</p><p class="exhibit-note">最新方法复核截至 2026 年 11 月 18 日。修订分析尚未完整并入投稿稿；此页仅呈现定性发现与研究范围，不沿用已需修订的图表数值。</p><p class="exhibit-note">正式标题沿用投稿稿。本页按截至 2026 年 11 月 18 日的方法复核更新；修订分析尚未完整并入该稿。</p><div class="exhibit-actions"><a class="exhibit-link" href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">来信索取论文</a><a class="text-link" href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">论文项目归档</a></div><p class="exhibit-note">所链接的项目档案展示较早投稿版本，其图表与机制解释尚未纳入后续复核。</p></aside>
-</section>
-<section class="exhibit methods-exhibit" id="method" data-slide data-slide-title="方法" data-transition="reveal" tabindex="-1">
- <div class="exhibit-heading"><div><p class="kicker">实证研究</p><h2>方法与证据</h2></div></div>
- <div class="method-cards"><div class="method-card"><h3>生成配对答案</h3><p>比较有无街景影像、有无行政区文本时生成的答案。深圳全市研究包含 5,000 个点位，三模型比较使用其中 668 个点位。</p></div><div class="method-card"><h3>以纯文本回放答案</h3><p>将生成答案以纯文本回放并读取内部状态。条件差测量图像介导的答案变化，不代表多模态推断中视觉证据的直接占比。</p></div><div class="method-card"><h3>在路网上比较</h3><p>把读数与参照分歧映射到深圳路网，在行政区、答案类别与答案文本控制下比较空间模式，并检验读数用于核查抽样的价值。</p></div></div>
-<p class="exhibit-note method-version-note">正式标题沿用投稿稿。本页按截至 2026 年 11 月 18 日的方法复核更新；修订分析尚未完整并入该稿。</p> <p class="exhibit-note">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [审稿中手稿]. Sustainable Cities and Society.</p>
-</section>
-<section class="exhibit proposal-exhibit" id="programme" data-slide data-slide-title="研究计划" data-transition="rise" tabindex="-1">
- <div id="strand-02"><p class="kicker">研究计划 · 尚未启动</p><h2>哪些城市读数值得信任？</h2><p>从高维表征到可用于行动的城市指标</p></div>
- <div class="proposal-notes"><p>一项研究计划：大模型在现有城市记录之外增加什么，标量指标遗漏什么，以及这些差异何时影响街道决策。</p><p>当前主力研究视觉语言模型在城市识别任务中的机制可解释性，以及多模态模型在建成环境研究与实践中的价值与潜力。</p><p>已有实证研究考察深圳的 VLM 土地利用读数。研究计划拟在此基础上检验城市指标的信息增量、空间诊断与决策价值。</p><p class="exhibit-note">这是一份拟开展的研究计划。后续子研究尚未启动，不列作已完成或进行中的独立项目。</p><a class="text-link" href="mailto:laxiang@connect.hku.hk?subject=Research%20proposal">联系交流研究计划</a></div>
-</section>
+<div class="exhibition research-notes" data-deck>
+  <section class="exhibit rn-question" id="question" data-slide data-slide-title="研究概览" data-transition="fade" tabindex="-1">
+    <div class="rn-page rn-split">
+      <header>
+        <p class="rn-label">深圳 · 街景研究</p>
+        <h1><span>同区同类街景</span><span>的地理差异</span></h1>
+        <p class="rn-lead">当行政区和模型预测的用地类别都已知时，路网上相邻地点的内部读数是否仍然更相似？深圳街景的复核显示，邻点之间仍有相似性。把图像来源和答文用词也纳入对照后，这种相似性减弱。</p>
+        <a class="rn-link" href="#method" data-deck-link>内部读数的计算</a>
+        <nav id="strands" class="rn-index" aria-label="研究目录">
+          <a href="#output" data-deck-link><span>实证研究</span><strong>来源归因审计</strong></a>
+          <a href="#programme" data-deck-link><span>博士研究计划</span><strong>哪些城市读数值得信任？</strong></a>
+        </nav>
+      </header>
+      <figure class="neighbour-test">
+        <h2>716 对同区、同类的邻点</h2>
+        <p>每对地点位于同一区，模型看图后判为同类，并且落在同一路段或共用端点的路段上。横条表示两点读数之差的绝对值，按路网邻接权重取平均。</p>
+        <div class="comparison-bars">
+          <div>
+            <span>实际相邻地点</span><b>0.568</b>
+            <i aria-hidden="true" style="width:81.14%"></i>
+          </div>
+          <div>
+            <span>同区同类内随机重排</span><b>0.659</b>
+            <i aria-hidden="true" style="width:94.14%"></i>
+          </div>
+          <div>
+            <span>重排时再匹配图源和读数位置的词元</span><b>0.585</b>
+            <i aria-hidden="true" style="width:83.57%"></i>
+          </div>
+        </div>
+        <figcaption>以全市原始读数的标准差为单位。实际邻点间的差距比同区同类重排的期望小 13.8%。再匹配图源和词元，差距小 2.8%。</figcaption>
+        <a class="rn-link" href="/zh/#research">看街景与模型原答 ↗</a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="exhibit rn-output" id="output" data-slide data-slide-title="实证研究" data-transition="rise" tabindex="-1">
+    <div class="rn-page rn-split">
+      <div id="strand-01">
+        <p class="rn-label">期刊论文 · 审稿中</p>
+        <h2>面向街景土地利用制图的视觉语言模型来源归因审计</h2>
+        <p class="rn-byline">向麟予†、唐浩然†、陈俊楠、谭胜尧、杨伊扬*<br>† 共同第一作者。* 通讯作者。</p>
+        <p class="rn-lead">在行政区和预测用地类别相同的地方，模型内部读数随地理位置呈现怎样的变化？</p>
+        <p>我们分别改变街景影像和区名提示，收集模型给出的答案，再把答案作为纯文本送回模型，读取它此时的内部状态。</p>
+        <a class="rn-link" data-deck-link href="#method">方法与证据</a>
+      </div>
+      <aside class="rn-notes">
+        <h3>样本与版本</h3>
+        <dl class="rn-sample">
+          <div><dt>5,000</dt><dd>深圳街景点位，采用 Qwen3-VL-8B。</dd></div>
+          <div><dt>668</dt><dd>从中选取的点位，用于三类模型比较。</dd></div>
+        </dl>
+        <p>Sustainable Cities and Society 审稿中，2026</p>
+        <p class="rn-small">项目档案保留投稿原稿。网页另列 2026 年 12 月 15 日复核的 716 对邻点对照，尚未并入送审稿。</p>
+        <div class="rn-links">
+          <a class="rn-link" href="mailto:laxiang@connect.hku.hk?subject=Manuscript%20request">来信索取论文</a>
+          <a class="rn-link" href="https://lrryu.github.io/Seeing-and-Assuming-Named/" target="_blank" rel="noopener">论文项目归档</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="exhibit rn-method" id="method" data-slide data-slide-title="方法与证据" data-transition="reveal" tabindex="-1">
+    <div class="rn-page">
+      <header class="rn-method-head">
+        <h2>方法与证据</h2>
+        <a class="rn-link" href="/zh/#research">回到首页的街景对照</a>
+      </header>
+      <dl class="rn-evidence">
+        <div>
+          <dt>回答与回放</dt>
+          <dd>地理分析固定区名。分别回放有图、无图时生成的文字，在第一条视觉依据开头后第 6 个词元（P6）读取内部状态。</dd>
+          <dd>配对条件改变生成答案及其回放状态。现有证据支持答案条件化的读数，尚不能直接分解视觉与文本各自的贡献。</dd>
+        </div>
+        <div>
+          <dt>读数的空间分布</dt>
+          <dd>将有图和无图两次回放的状态相减，取它在同一方向上的分量，按全市标准化。5,000 处中有 4,931 处匹配到路网。</dd>
+          <dd>考虑行政区与有图时的预测主类后，读数的空间聚集程度减弱。答文用词也与读数有关。仅凭这种分布还不能判定城市形态造成了差异。</dd>
+        </div>
+        <div>
+          <dt>分歧与人工复核</dt>
+          <dd>把模型给出的用地类别与外部参照图层对照，考察按读数抽样能否更常找到两者不一致的点。</dd>
+          <dd>两者有分歧，哪一方需要修正仍待核查。已有人工复核尚未证明这种抽样能纠正更多用地标签。</dd>
+        </div>
+      </dl>
+      <p class="rn-citation">Xiang, L., Tang, H., Chen, J., Tan, S., &amp; Yang, Y. (2026). A source-attribution audit of vision-language models for urban land-use mapping from street view imagery [审稿中手稿]. Sustainable Cities and Society.</p>
+    </div>
+  </section>
+
+  <section class="exhibit rn-proposal" id="programme" data-slide data-slide-title="研究计划" data-transition="rise" tabindex="-1">
+    <div class="rn-page rn-split">
+      <div id="strand-02">
+        <p class="rn-label">研究计划 · 尚未启动</p>
+        <h2>哪些城市读数值得信任？</h2>
+        <p class="rn-subtitle">从高维表征到可用于行动的城市指标</p>
+        <p class="rn-lead">我计划比较街景模型和实地记录对同一条街的评价，检验把不同地点汇总成一个街道分数时，哪些局部差异会被忽略，又会怎样影响微更新选址。</p>
+        <a class="rn-link" href="/zh/#priority">步行性示例</a>
+      </div>
+      <div class="rn-notes">
+        <h3>拟在深圳检验的问题</h3>
+        <p>与市政 GIS 和常规街景分析相比，模型能多识别哪些差异？把结果压缩成一个分数时，哪些差异又会消失？</p>
+        <dl class="rn-references">
+          <div><dt>可见绿量</dt><dd>用植被掩膜核对</dd></div>
+          <div><dt>步行性</dt><dd>沿路线核查过街条件</dd></div>
+          <div><dt>感知安全</dt><dd>与分层抽样的居民评分比较</dd></div>
+        </dl>
+        <p>计划把差异标到路网上，从点位汇总到街道和街区，模拟绿化与步行微更新选址，检验哪些遗漏会改变优先顺序。</p>
+        <a class="rn-link" href="mailto:laxiang@connect.hku.hk?subject=Research%20proposal">联系交流研究计划</a>
+      </div>
+    </div>
+  </section>
 </div>
 </main>
 <div class="deck-controls" aria-label="翻页控制">
@@ -113,10 +206,10 @@
   </div>
 </footer>
 
-<script src="/assets/js/main.js?v=4400f0b0" defer></script>
-<script src="/assets/js/deck.js?v=4400f0b0" defer></script>
-<script src="/assets/js/model_embed.js?v=4400f0b0" defer></script>
-<script src="/assets/js/project_rooms.js?v=4400f0b0" defer></script>
-<script src="/assets/js/paper_folds.js?v=4400f0b0" defer></script>
+<script src="/assets/js/main.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/deck.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/model_embed.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/project_rooms.js?v=9aebb3f3" defer></script>
+<script src="/assets/js/paper_folds.js?v=9aebb3f3" defer></script>
 </body>
 </html>
